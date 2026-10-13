@@ -1,0 +1,622 @@
+{
+  "sentence": {
+    "english": "I like cats.",
+    "chinese": "我喜欢猫。",
+    "source": "unit-pattern",
+    "patternId": "demo-this-is"
+  },
+  "steps": [
+    {
+      "event": "初学",
+      "scaffold": "bilingual",
+      "chinese": true,
+      "audio": true,
+      "sentence": "I like cats."
+    },
+    {
+      "event": "逐渐熟练",
+      "scaffold": "audio",
+      "chinese": false,
+      "audio": true,
+      "sentence": "I like cats."
+    },
+    {
+      "event": "三天独立正确",
+      "scaffold": "context",
+      "chinese": false,
+      "audio": false,
+      "sentence": "I like cats."
+    },
+    {
+      "event": "首次错误恢复中文和语音",
+      "scaffold": "context",
+      "chinese": true,
+      "audio": true,
+      "sentence": "I like cats."
+    },
+    {
+      "event": "恢复后正确，记录提示证据",
+      "scaffold": "context",
+      "chinese": true,
+      "audio": true,
+      "sentence": "I like cats.",
+      "hintUsed": true
+    }
+  ],
+  "wordsPreserved": true,
+  "finalData": {
+    "schemaVersion": 3,
+    "sessionHistory": [
+      {
+        "id": "sentence-history:0",
+        "date": "2026-10-01",
+        "courseId": "demo-course",
+        "unitId": "demo-animals",
+        "type": "lesson",
+        "status": "completed",
+        "startedAt": "2026-10-08T11:52:17.547Z",
+        "lessonId": "demo-animals:lesson:1",
+        "firstTimeLessonCompletion": true,
+        "newWordIds": [
+          "demo-cat",
+          "demo-dog",
+          "demo-bird",
+          "demo-fish",
+          "demo-rabbit"
+        ],
+        "reviewWordIds": [],
+        "stage": "completed",
+        "questionPlan": [
+          {
+            "id": "engine:sentence-order:0:demo-cat",
+            "wordId": "demo-cat",
+            "attempts": 0,
+            "type": "sentence",
+            "variant": "order",
+            "prompt": "按顺序点词块，拼出句子",
+            "correctAnswer": "[\"I\",\"like\",\"cats.\"]",
+            "optionIds": [
+              "cats.",
+              "I",
+              "like"
+            ],
+            "audioText": "I like cats.",
+            "slowAudioEnabled": true,
+            "chineseClue": "我喜欢猫。",
+            "sentenceScaffold": "audio"
+          }
+        ],
+        "currentQuestionIndex": 1,
+        "currentQuestionId": "engine:image-word:0:demo-cat",
+        "answers": [
+          {
+            "questionId": "engine:sentence-order:0:demo-cat",
+            "wordId": "demo-cat",
+            "questionType": "sentence",
+            "skill": "sentence",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-01T12:00:00",
+            "correct": true,
+            "answer": "[\"I\",\"like\",\"cats.\"]",
+            "evidenceId": "sentence-history:0",
+            "evidenceSource": "recorded"
+          }
+        ],
+        "correctCount": 1,
+        "wrongCount": 0,
+        "rewardClaimed": false,
+        "learnIndex": 0,
+        "autoPlayedWordIds": [],
+        "autoPlayedQuestionIds": [],
+        "autoPlayedFeedbackIds": [],
+        "retryQueue": [],
+        "retryAddedQuestionIds": [],
+        "retryDeferrals": [],
+        "createdAt": "2026-10-08T11:52:17.547Z",
+        "updatedAt": "2026-10-08T11:52:17.547Z"
+      },
+      {
+        "id": "sentence-history:1",
+        "date": "2026-10-02",
+        "courseId": "demo-course",
+        "unitId": "demo-animals",
+        "type": "lesson",
+        "status": "completed",
+        "startedAt": "2026-10-08T11:52:17.547Z",
+        "lessonId": "demo-animals:lesson:1",
+        "firstTimeLessonCompletion": true,
+        "newWordIds": [
+          "demo-cat",
+          "demo-dog",
+          "demo-bird",
+          "demo-fish",
+          "demo-rabbit"
+        ],
+        "reviewWordIds": [],
+        "stage": "completed",
+        "questionPlan": [
+          {
+            "id": "engine:sentence-order:0:demo-cat",
+            "wordId": "demo-cat",
+            "attempts": 0,
+            "type": "sentence",
+            "variant": "order",
+            "prompt": "按顺序点词块，拼出句子",
+            "correctAnswer": "[\"I\",\"like\",\"cats.\"]",
+            "optionIds": [
+              "cats.",
+              "I",
+              "like"
+            ],
+            "audioText": "I like cats.",
+            "slowAudioEnabled": true,
+            "chineseClue": "我喜欢猫。",
+            "sentenceScaffold": "audio"
+          }
+        ],
+        "currentQuestionIndex": 1,
+        "currentQuestionId": "engine:image-word:0:demo-cat",
+        "answers": [
+          {
+            "questionId": "engine:sentence-order:0:demo-cat",
+            "wordId": "demo-cat",
+            "questionType": "sentence",
+            "skill": "sentence",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-02T12:00:00",
+            "correct": true,
+            "answer": "[\"I\",\"like\",\"cats.\"]",
+            "evidenceId": "sentence-history:1",
+            "evidenceSource": "recorded"
+          }
+        ],
+        "correctCount": 1,
+        "wrongCount": 0,
+        "rewardClaimed": false,
+        "learnIndex": 0,
+        "autoPlayedWordIds": [],
+        "autoPlayedQuestionIds": [],
+        "autoPlayedFeedbackIds": [],
+        "retryQueue": [],
+        "retryAddedQuestionIds": [],
+        "retryDeferrals": [],
+        "createdAt": "2026-10-08T11:52:17.547Z",
+        "updatedAt": "2026-10-08T11:52:17.547Z"
+      },
+      {
+        "id": "sentence-history:2",
+        "date": "2026-10-03",
+        "courseId": "demo-course",
+        "unitId": "demo-animals",
+        "type": "lesson",
+        "status": "completed",
+        "startedAt": "2026-10-08T11:52:17.547Z",
+        "lessonId": "demo-animals:lesson:1",
+        "firstTimeLessonCompletion": true,
+        "newWordIds": [
+          "demo-cat",
+          "demo-dog",
+          "demo-bird",
+          "demo-fish",
+          "demo-rabbit"
+        ],
+        "reviewWordIds": [],
+        "stage": "completed",
+        "questionPlan": [
+          {
+            "id": "engine:sentence-order:0:demo-cat",
+            "wordId": "demo-cat",
+            "attempts": 0,
+            "type": "sentence",
+            "variant": "order",
+            "prompt": "按顺序点词块，拼出句子",
+            "correctAnswer": "[\"I\",\"like\",\"cats.\"]",
+            "optionIds": [
+              "cats.",
+              "I",
+              "like"
+            ],
+            "audioText": "I like cats.",
+            "slowAudioEnabled": true,
+            "chineseClue": "我喜欢猫。",
+            "sentenceScaffold": "audio"
+          }
+        ],
+        "currentQuestionIndex": 1,
+        "currentQuestionId": "engine:image-word:0:demo-cat",
+        "answers": [
+          {
+            "questionId": "engine:sentence-order:0:demo-cat",
+            "wordId": "demo-cat",
+            "questionType": "sentence",
+            "skill": "sentence",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-03T12:00:00",
+            "correct": true,
+            "answer": "[\"I\",\"like\",\"cats.\"]",
+            "evidenceId": "sentence-history:2",
+            "evidenceSource": "recorded"
+          }
+        ],
+        "correctCount": 1,
+        "wrongCount": 0,
+        "rewardClaimed": false,
+        "learnIndex": 0,
+        "autoPlayedWordIds": [],
+        "autoPlayedQuestionIds": [],
+        "autoPlayedFeedbackIds": [],
+        "retryQueue": [],
+        "retryAddedQuestionIds": [],
+        "retryDeferrals": [],
+        "createdAt": "2026-10-08T11:52:17.547Z",
+        "updatedAt": "2026-10-08T11:52:17.547Z"
+      }
+    ],
+    "dailyStats": {},
+    "rewardLedger": {
+      "lessonIds": [],
+      "reviewKeys": [],
+      "eggDates": []
+    },
+    "courses": [
+      {
+        "id": "demo-course",
+        "title": "英语小岛示范课程",
+        "description": "用于体验的数据，后续可以替换为学校教材。",
+        "unitIds": [
+          "demo-animals"
+        ],
+        "active": true,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z"
+      }
+    ],
+    "units": [
+      {
+        "id": "demo-animals",
+        "courseId": "demo-course",
+        "title": "Unit 1 Animals",
+        "order": 0,
+        "theme": "animals",
+        "wordIds": [
+          "demo-cat",
+          "demo-dog",
+          "demo-bird",
+          "demo-fish",
+          "demo-rabbit"
+        ],
+        "sentencePatternIds": [
+          "demo-this-is"
+        ],
+        "status": "ready",
+        "learningObjectives": [
+          "听懂常见动物词",
+          "看图认出英文",
+          "理解 This is a ___."
+        ]
+      }
+    ],
+    "words": [
+      {
+        "id": "demo-cat",
+        "english": "cat",
+        "chinese": "猫",
+        "phonetic": "/kæt/",
+        "example": "",
+        "unitId": "demo-animals",
+        "order": 0,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z",
+        "exampleSource": "auto",
+        "exampleChinese": ""
+      },
+      {
+        "id": "demo-dog",
+        "english": "dog",
+        "chinese": "狗",
+        "phonetic": "/dɒɡ/",
+        "example": "",
+        "unitId": "demo-animals",
+        "order": 1,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z",
+        "exampleSource": "auto",
+        "exampleChinese": ""
+      },
+      {
+        "id": "demo-bird",
+        "english": "bird",
+        "chinese": "鸟",
+        "phonetic": "/bɜːrd/",
+        "example": "",
+        "unitId": "demo-animals",
+        "order": 2,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z",
+        "exampleSource": "auto",
+        "exampleChinese": ""
+      },
+      {
+        "id": "demo-fish",
+        "english": "fish",
+        "chinese": "鱼",
+        "phonetic": "/fɪʃ/",
+        "example": "",
+        "unitId": "demo-animals",
+        "order": 3,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z",
+        "exampleSource": "auto",
+        "exampleChinese": ""
+      },
+      {
+        "id": "demo-rabbit",
+        "english": "rabbit",
+        "chinese": "兔子",
+        "phonetic": "/ˈræbɪt/",
+        "example": "",
+        "unitId": "demo-animals",
+        "order": 4,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z",
+        "exampleSource": "auto",
+        "exampleChinese": ""
+      }
+    ],
+    "sentencePatterns": [
+      {
+        "id": "demo-this-is",
+        "unitId": "demo-animals",
+        "template": "I like ___.",
+        "chinese": "我喜欢___。",
+        "examples": [],
+        "order": 0,
+        "compatibleWordTypes": [
+          "animal"
+        ],
+        "difficulty": 1
+      }
+    ],
+    "wordProgress": {
+      "demo-cat": {
+        "wordId": "demo-cat",
+        "meaning": 0,
+        "listening": 0,
+        "spelling": 0,
+        "sentence": 3.968,
+        "overallMastery": 0.7936,
+        "mastery": 0.7936,
+        "correctCount": 1,
+        "wrongCount": 1,
+        "successfulDays": [],
+        "recentErrors": [
+          {
+            "evidenceId": "59fe8d22-2c37-4a6a-90ec-bccf2f5d1e3d:engine:sentence-order:0:demo-cat:1",
+            "questionId": "engine:sentence-order:0:demo-cat",
+            "skill": "sentence",
+            "date": "2026-10-08",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:52:17.554Z"
+          }
+        ],
+        "stage": "recognizing",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0.168
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0.2
+            },
+            "failedSkills": [
+              "sentence"
+            ]
+          }
+        },
+        "processedEvidenceIds": [
+          "59fe8d22-2c37-4a6a-90ec-bccf2f5d1e3d:engine:sentence-order:0:demo-cat:1",
+          "59fe8d22-2c37-4a6a-90ec-bccf2f5d1e3d:engine:sentence-order:0:demo-cat:2"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08",
+        "lastWrongAt": "2026-10-08"
+      },
+      "demo-dog": {
+        "wordId": "demo-dog",
+        "meaning": 0,
+        "listening": 0,
+        "spelling": 0,
+        "sentence": 0,
+        "overallMastery": 0,
+        "mastery": 0,
+        "correctCount": 0,
+        "wrongCount": 0,
+        "successfulDays": [],
+        "recentErrors": [],
+        "stage": "introduced",
+        "dailySkillEvidence": {},
+        "processedEvidenceIds": [],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09"
+      },
+      "demo-bird": {
+        "wordId": "demo-bird",
+        "meaning": 0,
+        "listening": 0,
+        "spelling": 0,
+        "sentence": 0,
+        "overallMastery": 0,
+        "mastery": 0,
+        "correctCount": 0,
+        "wrongCount": 0,
+        "successfulDays": [],
+        "recentErrors": [],
+        "stage": "introduced",
+        "dailySkillEvidence": {},
+        "processedEvidenceIds": [],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09"
+      },
+      "demo-fish": {
+        "wordId": "demo-fish",
+        "meaning": 0,
+        "listening": 0,
+        "spelling": 0,
+        "sentence": 0,
+        "overallMastery": 0,
+        "mastery": 0,
+        "correctCount": 0,
+        "wrongCount": 0,
+        "successfulDays": [],
+        "recentErrors": [],
+        "stage": "introduced",
+        "dailySkillEvidence": {},
+        "processedEvidenceIds": [],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09"
+      },
+      "demo-rabbit": {
+        "wordId": "demo-rabbit",
+        "meaning": 0,
+        "listening": 0,
+        "spelling": 0,
+        "sentence": 0,
+        "overallMastery": 0,
+        "mastery": 0,
+        "correctCount": 0,
+        "wrongCount": 0,
+        "successfulDays": [],
+        "recentErrors": [],
+        "stage": "introduced",
+        "dailySkillEvidence": {},
+        "processedEvidenceIds": [],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09"
+      }
+    },
+    "userProgress": {
+      "coins": 0,
+      "stars": 0,
+      "completedDays": [],
+      "completedLessonIds": [],
+      "completedUnitIds": [],
+      "activeCourseId": "demo-course",
+      "activeUnitId": "demo-animals"
+    },
+    "petState": {
+      "egg": {
+        "progress": 0,
+        "target": 7,
+        "status": "growing"
+      },
+      "unlockedPetIds": []
+    },
+    "settings": {
+      "showPhonetic": false,
+      "soundEnabled": true,
+      "ttsRate": 0.85,
+      "difficultyProfile": "beginner-primary"
+    },
+    "activeSession": {
+      "id": "59fe8d22-2c37-4a6a-90ec-bccf2f5d1e3d",
+      "date": "2026-10-08",
+      "courseId": "demo-course",
+      "unitId": "demo-animals",
+      "type": "lesson",
+      "status": "active",
+      "startedAt": "2026-10-08T11:52:17.552Z",
+      "lessonId": "demo-animals:lesson:1",
+      "firstTimeLessonCompletion": true,
+      "newWordIds": [
+        "demo-cat",
+        "demo-dog",
+        "demo-bird",
+        "demo-fish",
+        "demo-rabbit"
+      ],
+      "reviewWordIds": [],
+      "stage": "sentence",
+      "questionPlan": [
+        {
+          "id": "engine:sentence-order:0:demo-cat",
+          "wordId": "demo-cat",
+          "attempts": 2,
+          "type": "sentence",
+          "variant": "order",
+          "prompt": "按顺序点词块，拼出句子",
+          "correctAnswer": "[\"I\",\"like\",\"cats.\"]",
+          "optionIds": [
+            "cats.",
+            "I",
+            "like"
+          ],
+          "audioText": "I like cats.",
+          "slowAudioEnabled": true,
+          "chineseClue": "我喜欢猫。",
+          "sentenceScaffold": "context",
+          "hintUsed": true
+        }
+      ],
+      "currentQuestionIndex": 0,
+      "currentQuestionId": "engine:sentence-order:0:demo-cat",
+      "answers": [
+        {
+          "questionId": "engine:sentence-order:0:demo-cat",
+          "wordId": "demo-cat",
+          "questionType": "sentence",
+          "skill": "sentence",
+          "correct": false,
+          "answer": "[\"cats.\",\"like\",\"I\"]",
+          "attemptNumber": 1,
+          "hintUsed": false,
+          "answeredAt": "2026-10-08T11:52:17.554Z",
+          "evidenceId": "59fe8d22-2c37-4a6a-90ec-bccf2f5d1e3d:engine:sentence-order:0:demo-cat:1",
+          "evidenceSource": "recorded"
+        },
+        {
+          "questionId": "engine:sentence-order:0:demo-cat",
+          "wordId": "demo-cat",
+          "questionType": "sentence",
+          "skill": "sentence",
+          "correct": true,
+          "answer": "[\"I\",\"like\",\"cats.\"]",
+          "attemptNumber": 2,
+          "hintUsed": true,
+          "answeredAt": "2026-10-08T11:52:17.555Z",
+          "evidenceId": "59fe8d22-2c37-4a6a-90ec-bccf2f5d1e3d:engine:sentence-order:0:demo-cat:2",
+          "evidenceSource": "recorded"
+        }
+      ],
+      "correctCount": 1,
+      "wrongCount": 0,
+      "rewardClaimed": false,
+      "learnIndex": 5,
+      "autoPlayedWordIds": [],
+      "autoPlayedQuestionIds": [],
+      "autoPlayedFeedbackIds": [],
+      "retryQueue": [],
+      "retryAddedQuestionIds": [],
+      "retryDeferrals": [],
+      "createdAt": "2026-10-08T11:52:17.552Z",
+      "updatedAt": "2026-10-08T11:52:17.555Z",
+      "questionFeedback": "correct",
+      "selectedAnswer": "[\"I\",\"like\",\"cats.\"]"
+    }
+  }
+}

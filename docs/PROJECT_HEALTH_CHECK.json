@@ -1,0 +1,159 @@
+{
+  "checkedOn": "2026-10-13",
+  "timezone": "Asia/Shanghai",
+  "scope": "Documentation, ignore rules and read-only engineering review; no business or UI changes",
+  "environment": {
+    "node": "v24.16.0",
+    "npm": "11.13.0",
+    "platform": "win32"
+  },
+  "installedVersions": {
+    "react": "19.3.0",
+    "react-router-dom": "7.18.4",
+    "typescript": "5.9.3",
+    "vite": "7.3.6",
+    "tailwindcss": "4.3.3",
+    "zustand": "5.0.15",
+    "lucide-react": "1.52.0",
+    "vitest": "3.2.7"
+  },
+  "checks": {
+    "install": {
+      "status": "passed",
+      "command": "npm install --cache .npm-cache --no-audit --no-fund",
+      "result": "up to date",
+      "existingEnvironment": true
+    },
+    "dev": {
+      "status": "passed",
+      "port": 4186,
+      "homeHttpStatus": 200,
+      "rootElementPresent": true,
+      "entryModuleHttpStatus": 200
+    },
+    "typecheck": {
+      "status": "passed",
+      "command": "npm run typecheck"
+    },
+    "tests": {
+      "status": "passed",
+      "command": "npm test",
+      "filesPassed": 16,
+      "testsPassed": 162
+    },
+    "build": {
+      "status": "passed",
+      "command": "npm run build",
+      "jsBytesApprox": 414740,
+      "jsGzipBytesApprox": 131160,
+      "cssBytesApprox": 67240
+    },
+    "secretScan": {
+      "status": "no-matches-found",
+      "scope": "Project text files excluding dependencies, cache, Git objects and generated bundles; common credential filenames and token signatures",
+      "environmentFilesFound": 0,
+      "privateKeyFilesFound": 0,
+      "patternMatches": 0,
+      "notAFullSecurityAudit": true
+    },
+    "dependencyVulnerabilityAudit": {
+      "status": "unavailable",
+      "reason": "npm audit response did not contain usable vulnerability statistics; no zero-vulnerability claim"
+    },
+    "ignoreRules": {
+      "status": "passed",
+      "rootRepositoryInitialized": false,
+      "examples": [
+        {
+          "file": "node_modules/react/package.json",
+          "ignored": true,
+          "status": 0
+        },
+        {
+          "file": "dist/index.html",
+          "ignored": true,
+          "status": 0
+        },
+        {
+          "file": "site-online/.openai/hosting.json",
+          "ignored": true,
+          "status": 0
+        },
+        {
+          "file": "发布包/english-island-static.zip",
+          "ignored": true,
+          "status": 0
+        },
+        {
+          "file": "验收截图/外网访问/单词本-外网.png",
+          "ignored": true,
+          "status": 0
+        },
+        {
+          "file": ".env",
+          "ignored": true,
+          "status": 0
+        },
+        {
+          "file": ".env.local",
+          "ignored": true,
+          "status": 0
+        },
+        {
+          "file": ".env.example",
+          "ignored": false,
+          "status": 1
+        },
+        {
+          "file": "src/data/demoCourse.ts",
+          "ignored": false,
+          "status": 1
+        },
+        {
+          "file": "package-lock.json",
+          "ignored": false,
+          "status": 1
+        },
+        {
+          "file": "public/audio/en/cat.wav",
+          "ignored": false,
+          "status": 1
+        },
+        {
+          "file": "英语小岛-备份-2026-10-13.json",
+          "ignored": true,
+          "status": 0
+        }
+      ]
+    },
+    "invariance": {
+      "status": "passed",
+      "filesCompared": 117,
+      "changedFiles": [],
+      "comparisonWindow": "After dependency validation, before and after documentation edits",
+      "covers": "src, public, package and lock files, build/type configs, HTML entrypoints"
+    },
+    "newMachineCleanInstall": {
+      "status": "not-run"
+    },
+    "mobileVisualQA": {
+      "status": "not-run-this-round"
+    },
+    "cellularAccess": {
+      "status": "not-verified-this-round",
+      "priorSitesDirectAccess": "blocked"
+    },
+    "githubUpload": {
+      "status": "not-performed"
+    },
+    "rootGitRepository": {
+      "exists": false
+    }
+  },
+  "uploadPreparation": {
+    "candidateFiles": 145,
+    "candidateBytes": 2738101,
+    "measurementExcludesGitHistory": true,
+    "notUploaded": true
+  }
+}

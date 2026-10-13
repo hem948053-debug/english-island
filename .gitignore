@@ -1,0 +1,53 @@
+# Dependencies, builds and caches
+node_modules/
+dist/
+.npm-cache/
+.vite/
+coverage/
+*.tsbuildinfo
+*.log
+
+# Local environment and credentials (examples can be shared)
+.env
+.env.*
+!.env.example
+.npmrc
+.netrc
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+.aws/
+
+# Operating system and editor local files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Existing hosting snapshot has its own Git repository; keep it local
+/site-online/
+/site-online-deploy.tar.gz
+/发布包/
+
+# Local references and acceptance screenshots
+/验收截图/
+/手机界面原型.png
+/ChatGPT 图像 *.jpg
+
+# Machine-specific deployment and browser QA evidence
+/docs/ONLINE_DEPLOYMENT.json
+/docs/ONLINE_ACCESS_CHECK.json
+/docs/LAN_COMPATIBILITY_CHECK.json
+/docs/LEARNING_ENGINE_FINAL_UI_CHECK.json
+
+# Private learning-data exports; demo content in src/data stays tracked
+/backups/
+/private-data/
+英语小岛-备份-*.json
+english-island-backup-*.json

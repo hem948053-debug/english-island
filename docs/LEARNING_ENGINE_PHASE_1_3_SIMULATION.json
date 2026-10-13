@@ -1,0 +1,1089 @@
+{
+  "steps": [
+    {
+      "word": "rabbit",
+      "date": "2026-10-07",
+      "event": "Day 1：新词卡接触，不加能力分",
+      "evidence": [],
+      "meaning": 0,
+      "listening": 0,
+      "spelling": 0,
+      "sentence": 0,
+      "overallMastery": 0,
+      "stage": "introduced",
+      "nextReviewAt": "2026-10-08",
+      "successfulDays": []
+    },
+    {
+      "word": "rabbit",
+      "date": "2026-10-07",
+      "event": "看图选词首次正确",
+      "evidence": [
+        {
+          "type": "image-word"
+        }
+      ],
+      "meaning": 0.45,
+      "listening": 0,
+      "spelling": 0,
+      "sentence": 0,
+      "overallMastery": 0.135,
+      "stage": "recognizing",
+      "nextReviewAt": "2026-10-08",
+      "successfulDays": [
+        "2026-10-07"
+      ]
+    },
+    {
+      "word": "rabbit",
+      "date": "2026-10-07",
+      "event": "听音选图首次错误",
+      "evidence": [
+        {
+          "type": "listen-image",
+          "correct": false
+        }
+      ],
+      "meaning": 0.45,
+      "listening": 0,
+      "spelling": 0,
+      "sentence": 0,
+      "overallMastery": 0.135,
+      "stage": "recognizing",
+      "nextReviewAt": "2026-10-08",
+      "successfulDays": []
+    },
+    {
+      "word": "rabbit",
+      "date": "2026-10-07",
+      "event": "缺字拼写首次错误",
+      "evidence": [
+        {
+          "type": "missing-letter",
+          "correct": false
+        }
+      ],
+      "meaning": 0.45,
+      "listening": 0,
+      "spelling": 0,
+      "sentence": 0,
+      "overallMastery": 0.135,
+      "stage": "recognizing",
+      "nextReviewAt": "2026-10-08",
+      "successfulDays": []
+    },
+    {
+      "word": "rabbit",
+      "date": "2026-10-07",
+      "event": "同日第二课：听音选词首次正确",
+      "evidence": [
+        {
+          "type": "listen-word"
+        }
+      ],
+      "meaning": 0.45,
+      "listening": 0.65,
+      "spelling": 0,
+      "sentence": 0,
+      "overallMastery": 0.33,
+      "stage": "recognizing",
+      "nextReviewAt": "2026-10-08",
+      "successfulDays": []
+    },
+    {
+      "word": "rabbit",
+      "date": "2026-10-08",
+      "event": "Day 2：看图、听音、缺字、句子填空均首次正确",
+      "evidence": [
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "missing-letter"
+        },
+        {
+          "type": "sentence-fill"
+        }
+      ],
+      "meaning": 0.9,
+      "listening": 1.3,
+      "spelling": 0.65,
+      "sentence": 0.65,
+      "overallMastery": 0.92,
+      "stage": "recognizing",
+      "nextReviewAt": "2026-10-09",
+      "successfulDays": [
+        "2026-10-08"
+      ]
+    },
+    {
+      "word": "rabbit",
+      "date": "2026-10-10",
+      "event": "Day 4：第二次跨日复习，中文回忆、听音、缺字、句序正确",
+      "evidence": [
+        {
+          "type": "chinese-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "missing-letter"
+        },
+        {
+          "type": "sentence-order"
+        }
+      ],
+      "meaning": 1.5,
+      "listening": 1.95,
+      "spelling": 1.3,
+      "sentence": 1.35,
+      "overallMastery": 1.565,
+      "stage": "recognizing",
+      "nextReviewAt": "2026-10-11",
+      "successfulDays": [
+        "2026-10-08",
+        "2026-10-10"
+      ]
+    },
+    {
+      "word": "rabbit",
+      "date": "2026-10-11",
+      "event": "第三次跨日复习：四类证据正确，仍有能力短板",
+      "evidence": [
+        {
+          "type": "chinese-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "missing-letter"
+        },
+        {
+          "type": "sentence-order"
+        }
+      ],
+      "meaning": 2.1,
+      "listening": 2.6,
+      "spelling": 1.95,
+      "sentence": 2.05,
+      "overallMastery": 2.21,
+      "stage": "recognizing",
+      "nextReviewAt": "2026-10-13",
+      "successfulDays": [
+        "2026-10-08",
+        "2026-10-10",
+        "2026-10-11"
+      ]
+    },
+    {
+      "word": "rabbit",
+      "date": "2026-10-13",
+      "event": "第四次跨日复习：开始可回忆",
+      "evidence": [
+        {
+          "type": "chinese-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "missing-letter"
+        },
+        {
+          "type": "sentence-order"
+        }
+      ],
+      "meaning": 2.7,
+      "listening": 3.25,
+      "spelling": 2.6,
+      "sentence": 2.75,
+      "overallMastery": 2.855,
+      "stage": "recalling",
+      "nextReviewAt": "2026-10-16",
+      "successfulDays": [
+        "2026-10-08",
+        "2026-10-10",
+        "2026-10-11",
+        "2026-10-13"
+      ]
+    },
+    {
+      "word": "rabbit",
+      "date": "2026-10-16",
+      "event": "第五次跨日复习：整体提升，尚未稳定掌握",
+      "evidence": [
+        {
+          "type": "chinese-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "missing-letter"
+        },
+        {
+          "type": "sentence-order"
+        }
+      ],
+      "meaning": 3.3,
+      "listening": 3.9,
+      "spelling": 3.25,
+      "sentence": 3.45,
+      "overallMastery": 3.5,
+      "stage": "recalling",
+      "nextReviewAt": "2026-10-19",
+      "successfulDays": [
+        "2026-10-08",
+        "2026-10-10",
+        "2026-10-11",
+        "2026-10-13",
+        "2026-10-16"
+      ]
+    },
+    {
+      "word": "rabbit",
+      "date": "2026-10-19",
+      "event": "第六次跨日复习：四维无明显短板，达到 mastered",
+      "evidence": [
+        {
+          "type": "chinese-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "missing-letter"
+        },
+        {
+          "type": "sentence-order"
+        }
+      ],
+      "meaning": 3.9,
+      "listening": 4.55,
+      "spelling": 3.9,
+      "sentence": 4.15,
+      "overallMastery": 4.145,
+      "stage": "mastered",
+      "nextReviewAt": "2026-10-26",
+      "successfulDays": [
+        "2026-10-08",
+        "2026-10-10",
+        "2026-10-11",
+        "2026-10-13",
+        "2026-10-16",
+        "2026-10-19"
+      ]
+    },
+    {
+      "word": "rabbit",
+      "date": "2026-10-26",
+      "event": "第七次跨日复习：稳定正确，复习间隔延至14天",
+      "evidence": [
+        {
+          "type": "chinese-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "missing-letter"
+        },
+        {
+          "type": "sentence-order"
+        }
+      ],
+      "meaning": 4.5,
+      "listening": 5,
+      "spelling": 4.55,
+      "sentence": 4.85,
+      "overallMastery": 4.73,
+      "stage": "mastered",
+      "nextReviewAt": "2026-11-09",
+      "successfulDays": [
+        "2026-10-08",
+        "2026-10-10",
+        "2026-10-11",
+        "2026-10-13",
+        "2026-10-16",
+        "2026-10-19",
+        "2026-10-26"
+      ]
+    },
+    {
+      "word": "cat",
+      "date": "2026-10-07",
+      "event": "Day 1：看图连续正确10次，meaning封顶1.5",
+      "evidence": [
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        }
+      ],
+      "meaning": 1.5,
+      "listening": 0,
+      "spelling": 0,
+      "sentence": 0,
+      "overallMastery": 0.45,
+      "stage": "recognizing",
+      "nextReviewAt": "2026-10-08",
+      "successfulDays": [
+        "2026-10-07"
+      ]
+    },
+    {
+      "word": "cat",
+      "date": "2026-10-08",
+      "event": "Day 2：看图连续正确10次，听音选词正确一次",
+      "evidence": [
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "listen-word"
+        }
+      ],
+      "meaning": 3,
+      "listening": 0.65,
+      "spelling": 0,
+      "sentence": 0,
+      "overallMastery": 1.095,
+      "stage": "recognizing",
+      "nextReviewAt": "2026-10-09",
+      "successfulDays": [
+        "2026-10-07",
+        "2026-10-08"
+      ]
+    },
+    {
+      "word": "cat",
+      "date": "2026-10-10",
+      "event": "Day 4：看图强、听辨出错，缺字正确但句子尚无证据",
+      "evidence": [
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "listen-image",
+          "correct": false
+        },
+        {
+          "type": "missing-letter"
+        }
+      ],
+      "meaning": 4.5,
+      "listening": 0.45,
+      "spelling": 0.65,
+      "sentence": 0,
+      "overallMastery": 1.615,
+      "stage": "recognizing",
+      "nextReviewAt": "2026-10-11",
+      "successfulDays": [
+        "2026-10-07",
+        "2026-10-08"
+      ]
+    },
+    {
+      "word": "dog",
+      "date": "2026-10-07",
+      "event": "Day 1：听音连续正确10次，看图和句子各正确一次",
+      "evidence": [
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "sentence-fill"
+        }
+      ],
+      "meaning": 0.45,
+      "listening": 1.5,
+      "spelling": 0,
+      "sentence": 0.65,
+      "overallMastery": 0.715,
+      "stage": "recognizing",
+      "nextReviewAt": "2026-10-08",
+      "successfulDays": [
+        "2026-10-07"
+      ]
+    },
+    {
+      "word": "dog",
+      "date": "2026-10-08",
+      "event": "Day 2：听辨强化，拼写用提示后正确，只得0.6倍证据",
+      "evidence": [
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "missing-letter",
+          "hintUsed": true
+        },
+        {
+          "type": "sentence-fill"
+        }
+      ],
+      "meaning": 0.9,
+      "listening": 3,
+      "spelling": 0.39,
+      "sentence": 1.3,
+      "overallMastery": 1.508,
+      "stage": "recognizing",
+      "nextReviewAt": "2026-10-09",
+      "successfulDays": [
+        "2026-10-07",
+        "2026-10-08"
+      ]
+    },
+    {
+      "word": "dog",
+      "date": "2026-10-10",
+      "event": "Day 4：听辨强，完整拼写第二次才正确，只得0.4倍证据",
+      "evidence": [
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "listen-word"
+        },
+        {
+          "type": "image-word"
+        },
+        {
+          "type": "full-spelling",
+          "correct": false
+        },
+        {
+          "type": "full-spelling",
+          "attemptNumber": 2
+        },
+        {
+          "type": "sentence-order"
+        }
+      ],
+      "meaning": 1.35,
+      "listening": 4.5,
+      "spelling": 0.55,
+      "sentence": 2,
+      "overallMastery": 2.265,
+      "stage": "recognizing",
+      "nextReviewAt": "2026-10-11",
+      "successfulDays": [
+        "2026-10-07",
+        "2026-10-08"
+      ]
+    }
+  ],
+  "progress": {
+    "rabbit": {
+      "wordId": "rabbit",
+      "meaning": 4.5,
+      "listening": 5,
+      "spelling": 4.55,
+      "sentence": 4.85,
+      "overallMastery": 4.73,
+      "mastery": 5,
+      "correctCount": 30,
+      "wrongCount": 2,
+      "successfulDays": [
+        "2026-10-08",
+        "2026-10-10",
+        "2026-10-11",
+        "2026-10-13",
+        "2026-10-16",
+        "2026-10-19",
+        "2026-10-26"
+      ],
+      "recentErrors": [
+        {
+          "evidenceId": "simulation:rabbit:2",
+          "questionId": "simulation:rabbit:2",
+          "skill": "listening",
+          "date": "2026-10-07",
+          "attemptNumber": 1,
+          "hintUsed": false,
+          "answeredAt": "2026-10-07T04:00:00.000Z"
+        },
+        {
+          "evidenceId": "simulation:rabbit:3",
+          "questionId": "simulation:rabbit:3",
+          "skill": "spelling",
+          "date": "2026-10-07",
+          "attemptNumber": 1,
+          "hintUsed": false,
+          "answeredAt": "2026-10-07T04:00:00.000Z"
+        }
+      ],
+      "stage": "mastered",
+      "dailySkillEvidence": {
+        "2026-10-07": {
+          "gain": {
+            "meaning": 0.45,
+            "listening": 0.65,
+            "spelling": 0,
+            "sentence": 0
+          },
+          "loss": {
+            "meaning": 0,
+            "listening": 0.2,
+            "spelling": 0.2,
+            "sentence": 0
+          },
+          "failedSkills": [
+            "listening",
+            "spelling"
+          ]
+        },
+        "2026-10-08": {
+          "gain": {
+            "meaning": 0.45,
+            "listening": 0.65,
+            "spelling": 0.65,
+            "sentence": 0.65
+          },
+          "loss": {
+            "meaning": 0,
+            "listening": 0,
+            "spelling": 0,
+            "sentence": 0
+          },
+          "failedSkills": []
+        },
+        "2026-10-10": {
+          "gain": {
+            "meaning": 0.6,
+            "listening": 0.65,
+            "spelling": 0.65,
+            "sentence": 0.7
+          },
+          "loss": {
+            "meaning": 0,
+            "listening": 0,
+            "spelling": 0,
+            "sentence": 0
+          },
+          "failedSkills": []
+        },
+        "2026-10-11": {
+          "gain": {
+            "meaning": 0.6,
+            "listening": 0.65,
+            "spelling": 0.65,
+            "sentence": 0.7
+          },
+          "loss": {
+            "meaning": 0,
+            "listening": 0,
+            "spelling": 0,
+            "sentence": 0
+          },
+          "failedSkills": []
+        },
+        "2026-10-13": {
+          "gain": {
+            "meaning": 0.6,
+            "listening": 0.65,
+            "spelling": 0.65,
+            "sentence": 0.7
+          },
+          "loss": {
+            "meaning": 0,
+            "listening": 0,
+            "spelling": 0,
+            "sentence": 0
+          },
+          "failedSkills": []
+        },
+        "2026-10-16": {
+          "gain": {
+            "meaning": 0.6,
+            "listening": 0.65,
+            "spelling": 0.65,
+            "sentence": 0.7
+          },
+          "loss": {
+            "meaning": 0,
+            "listening": 0,
+            "spelling": 0,
+            "sentence": 0
+          },
+          "failedSkills": []
+        },
+        "2026-10-19": {
+          "gain": {
+            "meaning": 0.6,
+            "listening": 0.65,
+            "spelling": 0.65,
+            "sentence": 0.7
+          },
+          "loss": {
+            "meaning": 0,
+            "listening": 0,
+            "spelling": 0,
+            "sentence": 0
+          },
+          "failedSkills": []
+        },
+        "2026-10-26": {
+          "gain": {
+            "meaning": 0.6,
+            "listening": 0.65,
+            "spelling": 0.65,
+            "sentence": 0.7
+          },
+          "loss": {
+            "meaning": 0,
+            "listening": 0,
+            "spelling": 0,
+            "sentence": 0
+          },
+          "failedSkills": []
+        }
+      },
+      "processedEvidenceIds": [
+        "simulation:rabbit:1",
+        "simulation:rabbit:2",
+        "simulation:rabbit:3",
+        "simulation:rabbit:4",
+        "simulation:rabbit:5",
+        "simulation:rabbit:6",
+        "simulation:rabbit:7",
+        "simulation:rabbit:8",
+        "simulation:rabbit:9",
+        "simulation:rabbit:10",
+        "simulation:rabbit:11",
+        "simulation:rabbit:12",
+        "simulation:rabbit:13",
+        "simulation:rabbit:14",
+        "simulation:rabbit:15",
+        "simulation:rabbit:16",
+        "simulation:rabbit:17",
+        "simulation:rabbit:18",
+        "simulation:rabbit:19",
+        "simulation:rabbit:20",
+        "simulation:rabbit:21",
+        "simulation:rabbit:22",
+        "simulation:rabbit:23",
+        "simulation:rabbit:24",
+        "simulation:rabbit:25",
+        "simulation:rabbit:26",
+        "simulation:rabbit:27",
+        "simulation:rabbit:28",
+        "simulation:rabbit:29",
+        "simulation:rabbit:30",
+        "simulation:rabbit:31",
+        "simulation:rabbit:32"
+      ],
+      "firstSeenAt": "2026-10-07",
+      "firstLearnedAt": "2026-10-07",
+      "nextReviewAt": "2026-11-09",
+      "lastReviewedAt": "2026-10-26",
+      "lastWrongAt": "2026-10-07"
+    },
+    "cat": {
+      "wordId": "cat",
+      "meaning": 4.5,
+      "listening": 0.45,
+      "spelling": 0.65,
+      "sentence": 0,
+      "overallMastery": 1.615,
+      "mastery": 1.615,
+      "correctCount": 32,
+      "wrongCount": 1,
+      "successfulDays": [
+        "2026-10-07",
+        "2026-10-08"
+      ],
+      "recentErrors": [
+        {
+          "evidenceId": "simulation:cat:64",
+          "questionId": "simulation:cat:64",
+          "skill": "listening",
+          "date": "2026-10-10",
+          "attemptNumber": 1,
+          "hintUsed": false,
+          "answeredAt": "2026-10-10T04:00:00.000Z"
+        }
+      ],
+      "stage": "recognizing",
+      "dailySkillEvidence": {
+        "2026-10-07": {
+          "gain": {
+            "meaning": 1.5,
+            "listening": 0,
+            "spelling": 0,
+            "sentence": 0
+          },
+          "loss": {
+            "meaning": 0,
+            "listening": 0,
+            "spelling": 0,
+            "sentence": 0
+          },
+          "failedSkills": []
+        },
+        "2026-10-08": {
+          "gain": {
+            "meaning": 1.5,
+            "listening": 0.65,
+            "spelling": 0,
+            "sentence": 0
+          },
+          "loss": {
+            "meaning": 0,
+            "listening": 0,
+            "spelling": 0,
+            "sentence": 0
+          },
+          "failedSkills": []
+        },
+        "2026-10-10": {
+          "gain": {
+            "meaning": 1.5,
+            "listening": 0,
+            "spelling": 0.65,
+            "sentence": 0
+          },
+          "loss": {
+            "meaning": 0,
+            "listening": 0.2,
+            "spelling": 0,
+            "sentence": 0
+          },
+          "failedSkills": [
+            "listening"
+          ]
+        }
+      },
+      "processedEvidenceIds": [
+        "simulation:cat:33",
+        "simulation:cat:34",
+        "simulation:cat:35",
+        "simulation:cat:36",
+        "simulation:cat:37",
+        "simulation:cat:38",
+        "simulation:cat:39",
+        "simulation:cat:40",
+        "simulation:cat:41",
+        "simulation:cat:42",
+        "simulation:cat:43",
+        "simulation:cat:44",
+        "simulation:cat:45",
+        "simulation:cat:46",
+        "simulation:cat:47",
+        "simulation:cat:48",
+        "simulation:cat:49",
+        "simulation:cat:50",
+        "simulation:cat:51",
+        "simulation:cat:52",
+        "simulation:cat:53",
+        "simulation:cat:54",
+        "simulation:cat:55",
+        "simulation:cat:56",
+        "simulation:cat:57",
+        "simulation:cat:58",
+        "simulation:cat:59",
+        "simulation:cat:60",
+        "simulation:cat:61",
+        "simulation:cat:62",
+        "simulation:cat:63",
+        "simulation:cat:64",
+        "simulation:cat:65"
+      ],
+      "firstSeenAt": "2026-10-07",
+      "firstLearnedAt": "2026-10-07",
+      "nextReviewAt": "2026-10-11",
+      "lastReviewedAt": "2026-10-10",
+      "lastWrongAt": "2026-10-10"
+    },
+    "dog": {
+      "wordId": "dog",
+      "meaning": 1.35,
+      "listening": 4.5,
+      "spelling": 0.55,
+      "sentence": 2,
+      "overallMastery": 2.265,
+      "mastery": 2.265,
+      "correctCount": 38,
+      "wrongCount": 1,
+      "successfulDays": [
+        "2026-10-07",
+        "2026-10-08"
+      ],
+      "recentErrors": [
+        {
+          "evidenceId": "simulation:dog:102",
+          "questionId": "simulation:dog:102",
+          "skill": "spelling",
+          "date": "2026-10-10",
+          "attemptNumber": 1,
+          "hintUsed": false,
+          "answeredAt": "2026-10-10T04:00:00.000Z"
+        }
+      ],
+      "stage": "recognizing",
+      "dailySkillEvidence": {
+        "2026-10-07": {
+          "gain": {
+            "meaning": 0.45,
+            "listening": 1.5,
+            "spelling": 0,
+            "sentence": 0.65
+          },
+          "loss": {
+            "meaning": 0,
+            "listening": 0,
+            "spelling": 0,
+            "sentence": 0
+          },
+          "failedSkills": []
+        },
+        "2026-10-08": {
+          "gain": {
+            "meaning": 0.45,
+            "listening": 1.5,
+            "spelling": 0.39,
+            "sentence": 0.65
+          },
+          "loss": {
+            "meaning": 0,
+            "listening": 0,
+            "spelling": 0,
+            "sentence": 0
+          },
+          "failedSkills": []
+        },
+        "2026-10-10": {
+          "gain": {
+            "meaning": 0.45,
+            "listening": 1.5,
+            "spelling": 0.36,
+            "sentence": 0.7
+          },
+          "loss": {
+            "meaning": 0,
+            "listening": 0,
+            "spelling": 0.2,
+            "sentence": 0
+          },
+          "failedSkills": [
+            "spelling"
+          ]
+        }
+      },
+      "processedEvidenceIds": [
+        "simulation:dog:66",
+        "simulation:dog:67",
+        "simulation:dog:68",
+        "simulation:dog:69",
+        "simulation:dog:70",
+        "simulation:dog:71",
+        "simulation:dog:72",
+        "simulation:dog:73",
+        "simulation:dog:74",
+        "simulation:dog:75",
+        "simulation:dog:76",
+        "simulation:dog:77",
+        "simulation:dog:78",
+        "simulation:dog:79",
+        "simulation:dog:80",
+        "simulation:dog:81",
+        "simulation:dog:82",
+        "simulation:dog:83",
+        "simulation:dog:84",
+        "simulation:dog:85",
+        "simulation:dog:86",
+        "simulation:dog:87",
+        "simulation:dog:88",
+        "simulation:dog:89",
+        "simulation:dog:90",
+        "simulation:dog:91",
+        "simulation:dog:92",
+        "simulation:dog:93",
+        "simulation:dog:94",
+        "simulation:dog:95",
+        "simulation:dog:96",
+        "simulation:dog:97",
+        "simulation:dog:98",
+        "simulation:dog:99",
+        "simulation:dog:100",
+        "simulation:dog:101",
+        "simulation:dog:102",
+        "simulation:dog:103",
+        "simulation:dog:104"
+      ],
+      "firstSeenAt": "2026-10-07",
+      "firstLearnedAt": "2026-10-07",
+      "nextReviewAt": "2026-10-11",
+      "lastReviewedAt": "2026-10-10",
+      "lastWrongAt": "2026-10-10"
+    }
+  }
+}

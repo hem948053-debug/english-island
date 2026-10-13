@@ -1,0 +1,555 @@
+{
+  "date": "2026-10-08",
+  "skills": {
+    "demo-rabbit": {
+      "wordId": "demo-rabbit",
+      "meaning": 4,
+      "listening": 1.5,
+      "spelling": 2,
+      "sentence": 2.5,
+      "overallMastery": 2.55,
+      "mastery": 0,
+      "correctCount": 0,
+      "wrongCount": 0,
+      "successfulDays": [],
+      "recentErrors": [],
+      "stage": "recognizing",
+      "dailySkillEvidence": {},
+      "processedEvidenceIds": [],
+      "firstSeenAt": "2026-10-01",
+      "firstLearnedAt": "2026-10-01"
+    },
+    "demo-cat": {
+      "wordId": "demo-cat",
+      "meaning": 0.5,
+      "listening": 4,
+      "spelling": 3,
+      "sentence": 3,
+      "overallMastery": 2.55,
+      "mastery": 0,
+      "correctCount": 0,
+      "wrongCount": 0,
+      "successfulDays": [],
+      "recentErrors": [],
+      "stage": "recognizing",
+      "dailySkillEvidence": {},
+      "processedEvidenceIds": [],
+      "firstSeenAt": "2026-10-01",
+      "firstLearnedAt": "2026-10-01"
+    },
+    "demo-dog": {
+      "wordId": "demo-dog",
+      "meaning": 4,
+      "listening": 4,
+      "spelling": 0.5,
+      "sentence": 3,
+      "overallMastery": 3.1,
+      "mastery": 0,
+      "correctCount": 0,
+      "wrongCount": 0,
+      "successfulDays": [],
+      "recentErrors": [],
+      "stage": "producing",
+      "dailySkillEvidence": {},
+      "processedEvidenceIds": [],
+      "firstSeenAt": "2026-10-01",
+      "firstLearnedAt": "2026-10-01"
+    }
+  },
+  "adaptive": {
+    "questions": [
+      {
+        "id": "engine:image-word:1:demo-cat",
+        "wordId": "demo-cat",
+        "attempts": 0,
+        "type": "image-word",
+        "prompt": "看图片，选择正确的单词",
+        "correctAnswer": "demo-cat",
+        "optionIds": [
+          "demo-bird",
+          "demo-dog",
+          "demo-fish",
+          "demo-cat"
+        ],
+        "variant": "visual",
+        "slowAudioEnabled": false
+      },
+      {
+        "id": "engine:listen-word:0:demo-rabbit",
+        "wordId": "demo-rabbit",
+        "attempts": 0,
+        "type": "listen-word",
+        "prompt": "听一听，选出听到的单词",
+        "correctAnswer": "demo-rabbit",
+        "optionIds": [
+          "demo-rabbit",
+          "demo-dog",
+          "demo-fish",
+          "demo-bird"
+        ],
+        "variant": "choice",
+        "audioText": "rabbit",
+        "slowAudioEnabled": true
+      },
+      {
+        "id": "engine:missing-letter:2:demo-dog",
+        "wordId": "demo-dog",
+        "attempts": 0,
+        "type": "spell",
+        "variant": "blank",
+        "prompt": "补上缺少的字母：d_g",
+        "correctAnswer": "o",
+        "optionIds": [
+          "u",
+          "t",
+          "o"
+        ]
+      },
+      {
+        "id": "engine:listen-image:3:demo-rabbit",
+        "wordId": "demo-rabbit",
+        "attempts": 0,
+        "type": "listen-image",
+        "prompt": "听一听，选出正确图片",
+        "correctAnswer": "demo-rabbit",
+        "optionIds": [
+          "demo-rabbit",
+          "demo-fish",
+          "demo-bird",
+          "demo-cat"
+        ],
+        "variant": "visual",
+        "audioText": "rabbit",
+        "slowAudioEnabled": true
+      },
+      {
+        "id": "engine:sentence-order:5:demo-dog",
+        "wordId": "demo-dog",
+        "attempts": 0,
+        "type": "sentence",
+        "variant": "order",
+        "prompt": "按顺序点词块，拼出句子",
+        "correctAnswer": "[\"This\",\"is\",\"a\",\"dog.\"]",
+        "optionIds": [
+          "a",
+          "dog.",
+          "is",
+          "This"
+        ],
+        "audioText": "This is a dog.",
+        "slowAudioEnabled": true,
+        "chineseClue": "这是一只狗。"
+      },
+      {
+        "id": "engine:sentence-listening:4:demo-rabbit",
+        "wordId": "demo-rabbit",
+        "attempts": 0,
+        "type": "sentence",
+        "variant": "listen",
+        "prompt": "听一听，选出听到的句子",
+        "correctAnswer": "This is a rabbit.",
+        "optionIds": [
+          "This is a rabbit.",
+          "This is a fish.",
+          "This is a cat."
+        ],
+        "audioText": "This is a rabbit.",
+        "slowAudioEnabled": true
+      }
+    ],
+    "decisions": [
+      {
+        "questionId": "engine:image-word:1:demo-cat",
+        "wordId": "demo-cat",
+        "exercise": "image-word",
+        "skill": "meaning",
+        "reason": "meaning薄弱，符合单元目标",
+        "priority": 10.15
+      },
+      {
+        "questionId": "engine:listen-word:0:demo-rabbit",
+        "wordId": "demo-rabbit",
+        "exercise": "listen-word",
+        "skill": "listening",
+        "reason": "listening薄弱，符合单元目标",
+        "priority": 8.25
+      },
+      {
+        "questionId": "engine:missing-letter:2:demo-dog",
+        "wordId": "demo-dog",
+        "exercise": "missing-letter",
+        "skill": "spelling",
+        "reason": "spelling能力巩固",
+        "priority": 9
+      },
+      {
+        "questionId": "engine:listen-image:3:demo-rabbit",
+        "wordId": "demo-rabbit",
+        "exercise": "listen-image",
+        "skill": "listening",
+        "reason": "listening薄弱，符合单元目标",
+        "priority": 5.25
+      },
+      {
+        "questionId": "engine:sentence-order:5:demo-dog",
+        "wordId": "demo-dog",
+        "exercise": "sentence-order",
+        "skill": "sentence",
+        "reason": "sentence能力巩固",
+        "priority": 2.5
+      },
+      {
+        "questionId": "engine:sentence-listening:4:demo-rabbit",
+        "wordId": "demo-rabbit",
+        "exercise": "sentence-listening",
+        "skill": "listening",
+        "reason": "listening薄弱，符合单元目标",
+        "priority": 2.75
+      }
+    ],
+    "warnings": []
+  },
+  "fresh": {
+    "questions": [
+      {
+        "id": "engine:image-word:0:demo-cat",
+        "wordId": "demo-cat",
+        "attempts": 0,
+        "type": "image-word",
+        "prompt": "看图片，选择正确的单词",
+        "correctAnswer": "demo-cat",
+        "optionIds": [
+          "demo-dog",
+          "demo-rabbit",
+          "demo-cat",
+          "demo-bird"
+        ],
+        "variant": "visual",
+        "slowAudioEnabled": false
+      },
+      {
+        "id": "engine:image-word:2:demo-dog",
+        "wordId": "demo-dog",
+        "attempts": 0,
+        "type": "image-word",
+        "prompt": "看图片，选择正确的单词",
+        "correctAnswer": "demo-dog",
+        "optionIds": [
+          "demo-bird",
+          "demo-cat",
+          "demo-dog",
+          "demo-rabbit"
+        ],
+        "variant": "visual",
+        "slowAudioEnabled": false
+      },
+      {
+        "id": "engine:listen-image:1:demo-cat",
+        "wordId": "demo-cat",
+        "attempts": 0,
+        "type": "listen-image",
+        "prompt": "听一听，选出正确图片",
+        "correctAnswer": "demo-cat",
+        "optionIds": [
+          "demo-fish",
+          "demo-bird",
+          "demo-cat",
+          "demo-rabbit"
+        ],
+        "variant": "visual",
+        "audioText": "cat",
+        "slowAudioEnabled": true
+      },
+      {
+        "id": "engine:image-word:4:demo-bird",
+        "wordId": "demo-bird",
+        "attempts": 0,
+        "type": "image-word",
+        "prompt": "看图片，选择正确的单词",
+        "correctAnswer": "demo-bird",
+        "optionIds": [
+          "demo-dog",
+          "demo-bird",
+          "demo-rabbit",
+          "demo-fish"
+        ],
+        "variant": "visual",
+        "slowAudioEnabled": false
+      },
+      {
+        "id": "engine:image-word:6:demo-fish",
+        "wordId": "demo-fish",
+        "attempts": 0,
+        "type": "image-word",
+        "prompt": "看图片，选择正确的单词",
+        "correctAnswer": "demo-fish",
+        "optionIds": [
+          "demo-cat",
+          "demo-dog",
+          "demo-fish",
+          "demo-rabbit"
+        ],
+        "variant": "visual",
+        "slowAudioEnabled": false
+      },
+      {
+        "id": "engine:listen-image:3:demo-dog",
+        "wordId": "demo-dog",
+        "attempts": 0,
+        "type": "listen-image",
+        "prompt": "听一听，选出正确图片",
+        "correctAnswer": "demo-dog",
+        "optionIds": [
+          "demo-fish",
+          "demo-rabbit",
+          "demo-dog",
+          "demo-bird"
+        ],
+        "variant": "visual",
+        "audioText": "dog",
+        "slowAudioEnabled": true
+      },
+      {
+        "id": "engine:image-word:8:demo-rabbit",
+        "wordId": "demo-rabbit",
+        "attempts": 0,
+        "type": "image-word",
+        "prompt": "看图片，选择正确的单词",
+        "correctAnswer": "demo-rabbit",
+        "optionIds": [
+          "demo-bird",
+          "demo-cat",
+          "demo-rabbit",
+          "demo-fish"
+        ],
+        "variant": "visual",
+        "slowAudioEnabled": false
+      },
+      {
+        "id": "engine:listen-image:5:demo-bird",
+        "wordId": "demo-bird",
+        "attempts": 0,
+        "type": "listen-image",
+        "prompt": "听一听，选出正确图片",
+        "correctAnswer": "demo-bird",
+        "optionIds": [
+          "demo-cat",
+          "demo-bird",
+          "demo-dog",
+          "demo-fish"
+        ],
+        "variant": "visual",
+        "audioText": "bird",
+        "slowAudioEnabled": true
+      },
+      {
+        "id": "engine:listen-image:7:demo-fish",
+        "wordId": "demo-fish",
+        "attempts": 0,
+        "type": "listen-image",
+        "prompt": "听一听，选出正确图片",
+        "correctAnswer": "demo-fish",
+        "optionIds": [
+          "demo-bird",
+          "demo-cat",
+          "demo-fish",
+          "demo-dog"
+        ],
+        "variant": "visual",
+        "audioText": "fish",
+        "slowAudioEnabled": true
+      },
+      {
+        "id": "engine:sentence-fill:11:demo-dog",
+        "wordId": "demo-dog",
+        "attempts": 0,
+        "type": "sentence",
+        "variant": "blank",
+        "prompt": "填一填：This is a ____.",
+        "correctAnswer": "dog",
+        "optionIds": [
+          "dog",
+          "rabbit",
+          "bird"
+        ]
+      },
+      {
+        "id": "engine:listen-image:9:demo-rabbit",
+        "wordId": "demo-rabbit",
+        "attempts": 0,
+        "type": "listen-image",
+        "prompt": "听一听，选出正确图片",
+        "correctAnswer": "demo-rabbit",
+        "optionIds": [
+          "demo-bird",
+          "demo-fish",
+          "demo-rabbit",
+          "demo-dog"
+        ],
+        "variant": "visual",
+        "audioText": "rabbit",
+        "slowAudioEnabled": true
+      },
+      {
+        "id": "engine:listen-word:12:demo-bird",
+        "wordId": "demo-bird",
+        "attempts": 0,
+        "type": "listen-word",
+        "prompt": "听一听，选出听到的单词",
+        "correctAnswer": "demo-bird",
+        "optionIds": [
+          "demo-bird",
+          "demo-cat",
+          "demo-dog",
+          "demo-rabbit"
+        ],
+        "variant": "choice",
+        "audioText": "bird",
+        "slowAudioEnabled": true
+      },
+      {
+        "id": "engine:missing-letter:10:demo-cat",
+        "wordId": "demo-cat",
+        "attempts": 0,
+        "type": "adventure",
+        "variant": "blank",
+        "prompt": "补上缺少的字母：c_t",
+        "correctAnswer": "a",
+        "optionIds": [
+          "a",
+          "i",
+          "n"
+        ]
+      },
+      {
+        "id": "engine:missing-letter:13:demo-fish",
+        "wordId": "demo-fish",
+        "attempts": 0,
+        "type": "adventure",
+        "variant": "blank",
+        "prompt": "补上缺少的字母：fi_h",
+        "correctAnswer": "s",
+        "optionIds": [
+          "a",
+          "s",
+          "e"
+        ]
+      }
+    ],
+    "decisions": [
+      {
+        "questionId": "engine:image-word:0:demo-cat",
+        "wordId": "demo-cat",
+        "exercise": "image-word",
+        "skill": "meaning",
+        "reason": "新词最低meaning覆盖",
+        "priority": 12.15
+      },
+      {
+        "questionId": "engine:image-word:2:demo-dog",
+        "wordId": "demo-dog",
+        "exercise": "image-word",
+        "skill": "meaning",
+        "reason": "新词最低meaning覆盖",
+        "priority": 12.15
+      },
+      {
+        "questionId": "engine:listen-image:1:demo-cat",
+        "wordId": "demo-cat",
+        "exercise": "listen-image",
+        "skill": "listening",
+        "reason": "新词最低listening覆盖",
+        "priority": 11.25
+      },
+      {
+        "questionId": "engine:image-word:4:demo-bird",
+        "wordId": "demo-bird",
+        "exercise": "image-word",
+        "skill": "meaning",
+        "reason": "新词最低meaning覆盖",
+        "priority": 12.15
+      },
+      {
+        "questionId": "engine:image-word:6:demo-fish",
+        "wordId": "demo-fish",
+        "exercise": "image-word",
+        "skill": "meaning",
+        "reason": "新词最低meaning覆盖",
+        "priority": 12.15
+      },
+      {
+        "questionId": "engine:listen-image:3:demo-dog",
+        "wordId": "demo-dog",
+        "exercise": "listen-image",
+        "skill": "listening",
+        "reason": "新词最低listening覆盖",
+        "priority": 11.25
+      },
+      {
+        "questionId": "engine:image-word:8:demo-rabbit",
+        "wordId": "demo-rabbit",
+        "exercise": "image-word",
+        "skill": "meaning",
+        "reason": "新词最低meaning覆盖",
+        "priority": 12.15
+      },
+      {
+        "questionId": "engine:listen-image:5:demo-bird",
+        "wordId": "demo-bird",
+        "exercise": "listen-image",
+        "skill": "listening",
+        "reason": "新词最低listening覆盖",
+        "priority": 11.25
+      },
+      {
+        "questionId": "engine:listen-image:7:demo-fish",
+        "wordId": "demo-fish",
+        "exercise": "listen-image",
+        "skill": "listening",
+        "reason": "新词最低listening覆盖",
+        "priority": 11.25
+      },
+      {
+        "questionId": "engine:sentence-fill:11:demo-dog",
+        "wordId": "demo-dog",
+        "exercise": "sentence-fill",
+        "skill": "sentence",
+        "reason": "sentence能力巩固",
+        "priority": 4.75
+      },
+      {
+        "questionId": "engine:listen-image:9:demo-rabbit",
+        "wordId": "demo-rabbit",
+        "exercise": "listen-image",
+        "skill": "listening",
+        "reason": "新词最低listening覆盖",
+        "priority": 11.25
+      },
+      {
+        "questionId": "engine:listen-word:12:demo-bird",
+        "wordId": "demo-bird",
+        "exercise": "listen-word",
+        "skill": "listening",
+        "reason": "listening薄弱，符合单元目标",
+        "priority": 4.25
+      },
+      {
+        "questionId": "engine:missing-letter:10:demo-cat",
+        "wordId": "demo-cat",
+        "exercise": "missing-letter",
+        "skill": "spelling",
+        "reason": "spelling能力巩固",
+        "priority": 4.75
+      },
+      {
+        "questionId": "engine:missing-letter:13:demo-fish",
+        "wordId": "demo-fish",
+        "exercise": "missing-letter",
+        "skill": "spelling",
+        "reason": "spelling能力巩固",
+        "priority": 4.25
+      }
+    ],
+    "warnings": []
+  }
+}

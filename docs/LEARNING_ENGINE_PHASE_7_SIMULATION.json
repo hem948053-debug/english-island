@@ -1,0 +1,3913 @@
+{
+  "date": "2026-10-08",
+  "steps": [
+    {
+      "event": "第一次：5新词＋3到期旧词",
+      "type": "lesson",
+      "newWords": [
+        "cat",
+        "dog",
+        "bird",
+        "fish",
+        "rabbit"
+      ],
+      "reviewWords": [
+        "pen",
+        "book",
+        "pencil"
+      ],
+      "questions": 18,
+      "coins": 0,
+      "egg": 0
+    },
+    {
+      "event": "第二次：下一组5词＋上一课3个薄弱词，rabbit优先",
+      "type": "lesson",
+      "newWords": [
+        "panda",
+        "monkey",
+        "tiger",
+        "elephant",
+        "duck"
+      ],
+      "reviewWords": [
+        "rabbit",
+        "cat",
+        "dog"
+      ],
+      "questions": 18,
+      "coins": 20,
+      "egg": 1
+    },
+    {
+      "event": "第三次默认快速复习，今天错词优先",
+      "type": "review",
+      "newWords": [],
+      "reviewWords": [
+        "rabbit",
+        "ruler",
+        "desk",
+        "monkey",
+        "tiger",
+        "elephant",
+        "duck",
+        "bird"
+      ],
+      "questions": 8,
+      "coins": 40,
+      "egg": 1
+    },
+    {
+      "event": "主动第四次：仍允许下一组5新词",
+      "type": "lesson",
+      "newWords": [
+        "bear",
+        "lion",
+        "frog",
+        "horse",
+        "mouse"
+      ],
+      "reviewWords": [
+        "rabbit",
+        "elephant",
+        "tiger"
+      ],
+      "questions": 18,
+      "coins": 45,
+      "egg": 1
+    },
+    {
+      "event": "自由练习：只练所选School，正常能力证据",
+      "type": "practice",
+      "newWords": [],
+      "reviewWords": [
+        "pen",
+        "book",
+        "pencil",
+        "ruler",
+        "desk"
+      ],
+      "questions": 6,
+      "coins": 65,
+      "egg": 1
+    },
+    {
+      "event": "单元复习：只练Animals，薄弱词＋轮换覆盖",
+      "type": "unit-review",
+      "newWords": [],
+      "reviewWords": [
+        "rabbit",
+        "lion",
+        "frog",
+        "fish",
+        "cat",
+        "dog",
+        "panda",
+        "bird"
+      ],
+      "questions": 8,
+      "coins": 70,
+      "egg": 1
+    }
+  ],
+  "explicitNewStillAvailable": true,
+  "textbookPreserved": true,
+  "practiceProgressPreserved": true,
+  "nextDayReview": {
+    "courseId": "demo-course",
+    "unitId": "demo-animals",
+    "type": "review",
+    "newWordIds": [],
+    "reviewWordIds": [
+      "demo-rabbit",
+      "planner-horse",
+      "planner-mouse",
+      "planner-bear",
+      "planner-monkey",
+      "planner-frog",
+      "demo-fish",
+      "planner-duck"
+    ]
+  },
+  "finalData": {
+    "schemaVersion": 3,
+    "sessionHistory": [
+      {
+        "id": "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d",
+        "date": "2026-10-08",
+        "courseId": "demo-course",
+        "unitId": "demo-animals",
+        "type": "lesson",
+        "status": "completed",
+        "startedAt": "2026-10-08T13:20:59.125Z",
+        "lessonId": "demo-animals:lesson:1",
+        "firstTimeLessonCompletion": true,
+        "newWordIds": [
+          "demo-cat",
+          "demo-dog",
+          "demo-bird",
+          "demo-fish",
+          "demo-rabbit"
+        ],
+        "reviewWordIds": [
+          "planner-pen",
+          "planner-book",
+          "planner-pencil"
+        ],
+        "stage": "completed",
+        "questionPlan": [
+          {
+            "id": "engine:image-word:0:demo-cat",
+            "wordId": "demo-cat",
+            "attempts": 1,
+            "type": "image-word",
+            "prompt": "看图片，选择正确的单词",
+            "correctAnswer": "demo-cat",
+            "optionIds": [
+              "demo-dog",
+              "demo-rabbit",
+              "demo-cat",
+              "planner-monkey"
+            ],
+            "variant": "visual",
+            "slowAudioEnabled": false
+          },
+          {
+            "id": "engine:image-word:2:demo-dog",
+            "wordId": "demo-dog",
+            "attempts": 1,
+            "type": "image-word",
+            "prompt": "看图片，选择正确的单词",
+            "correctAnswer": "demo-dog",
+            "optionIds": [
+              "planner-monkey",
+              "demo-bird",
+              "demo-dog",
+              "planner-horse"
+            ],
+            "variant": "visual",
+            "slowAudioEnabled": false
+          },
+          {
+            "id": "engine:listen-image:1:demo-cat",
+            "wordId": "demo-cat",
+            "attempts": 1,
+            "type": "listen-image",
+            "prompt": "听一听，选出正确图片",
+            "correctAnswer": "demo-cat",
+            "optionIds": [
+              "demo-fish",
+              "demo-bird",
+              "demo-cat",
+              "demo-rabbit"
+            ],
+            "variant": "visual",
+            "audioText": "cat",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:image-word:4:demo-bird",
+            "wordId": "demo-bird",
+            "attempts": 1,
+            "type": "image-word",
+            "prompt": "看图片，选择正确的单词",
+            "correctAnswer": "demo-bird",
+            "optionIds": [
+              "planner-tiger",
+              "demo-bird",
+              "planner-mouse",
+              "planner-horse"
+            ],
+            "variant": "visual",
+            "slowAudioEnabled": false
+          },
+          {
+            "id": "engine:image-word:6:demo-fish",
+            "wordId": "demo-fish",
+            "attempts": 1,
+            "type": "image-word",
+            "prompt": "看图片，选择正确的单词",
+            "correctAnswer": "demo-fish",
+            "optionIds": [
+              "planner-bear",
+              "planner-panda",
+              "demo-fish",
+              "planner-duck"
+            ],
+            "variant": "visual",
+            "slowAudioEnabled": false
+          },
+          {
+            "id": "engine:listen-image:3:demo-dog",
+            "wordId": "demo-dog",
+            "attempts": 1,
+            "type": "listen-image",
+            "prompt": "听一听，选出正确图片",
+            "correctAnswer": "demo-dog",
+            "optionIds": [
+              "demo-fish",
+              "demo-rabbit",
+              "demo-dog",
+              "demo-bird"
+            ],
+            "variant": "visual",
+            "audioText": "dog",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:image-word:8:demo-rabbit",
+            "wordId": "demo-rabbit",
+            "attempts": 1,
+            "type": "image-word",
+            "prompt": "看图片，选择正确的单词",
+            "correctAnswer": "demo-rabbit",
+            "optionIds": [
+              "planner-elephant",
+              "demo-bird",
+              "demo-rabbit",
+              "planner-duck"
+            ],
+            "variant": "visual",
+            "slowAudioEnabled": false
+          },
+          {
+            "id": "engine:listen-image:5:demo-bird",
+            "wordId": "demo-bird",
+            "attempts": 1,
+            "type": "listen-image",
+            "prompt": "听一听，选出正确图片",
+            "correctAnswer": "demo-bird",
+            "optionIds": [
+              "demo-cat",
+              "demo-bird",
+              "demo-dog",
+              "demo-fish"
+            ],
+            "variant": "visual",
+            "audioText": "bird",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:listen-image:7:demo-fish",
+            "wordId": "demo-fish",
+            "attempts": 1,
+            "type": "listen-image",
+            "prompt": "听一听，选出正确图片",
+            "correctAnswer": "demo-fish",
+            "optionIds": [
+              "demo-bird",
+              "demo-cat",
+              "demo-fish",
+              "demo-dog"
+            ],
+            "variant": "visual",
+            "audioText": "fish",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:listen-word:10:planner-pen",
+            "wordId": "planner-pen",
+            "attempts": 1,
+            "type": "listen-word",
+            "prompt": "听一听，选出听到的单词",
+            "correctAnswer": "planner-pen",
+            "optionIds": [
+              "planner-pencil",
+              "planner-pen",
+              "planner-desk",
+              "planner-book"
+            ],
+            "variant": "choice",
+            "audioText": "pen",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:listen-image:9:demo-rabbit",
+            "wordId": "demo-rabbit",
+            "attempts": 2,
+            "type": "listen-image",
+            "prompt": "听一听，选出正确图片",
+            "correctAnswer": "demo-rabbit",
+            "optionIds": [
+              "demo-bird",
+              "demo-fish",
+              "demo-rabbit",
+              "demo-dog"
+            ],
+            "variant": "visual",
+            "audioText": "rabbit",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:sentence-listening:12:planner-pencil",
+            "wordId": "planner-pencil",
+            "attempts": 1,
+            "type": "sentence",
+            "variant": "listen",
+            "prompt": "听一听，选出听到的句子",
+            "correctAnswer": "This is my pencil.",
+            "optionIds": [
+              "This is my pencil.",
+              "This is my ruler.",
+              "This is my book."
+            ],
+            "audioText": "This is my pencil.",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:sentence-fill:13:demo-cat",
+            "wordId": "demo-cat",
+            "attempts": 1,
+            "type": "sentence",
+            "variant": "blank",
+            "prompt": "填一填：This is a ____.",
+            "correctAnswer": "cat",
+            "optionIds": [
+              "tiger",
+              "cat",
+              "bear"
+            ]
+          },
+          {
+            "id": "engine:sentence-fill:15:demo-bird",
+            "wordId": "demo-bird",
+            "attempts": 1,
+            "type": "sentence",
+            "variant": "blank",
+            "prompt": "填一填：This is a ____.",
+            "correctAnswer": "bird",
+            "optionIds": [
+              "bird",
+              "duck",
+              "frog"
+            ]
+          },
+          {
+            "id": "engine:missing-letter:11:planner-book",
+            "wordId": "planner-book",
+            "attempts": 1,
+            "type": "adventure",
+            "variant": "blank",
+            "prompt": "补上缺少的字母：bo_k",
+            "correctAnswer": "o",
+            "optionIds": [
+              "o",
+              "u",
+              "t"
+            ]
+          },
+          {
+            "id": "engine:sentence-fill:17:demo-rabbit",
+            "wordId": "demo-rabbit",
+            "attempts": 1,
+            "type": "sentence",
+            "variant": "blank",
+            "prompt": "填一填：This is a ____.",
+            "correctAnswer": "rabbit",
+            "optionIds": [
+              "rabbit",
+              "frog",
+              "duck"
+            ]
+          },
+          {
+            "id": "engine:missing-letter:14:demo-dog",
+            "wordId": "demo-dog",
+            "attempts": 1,
+            "type": "adventure",
+            "variant": "blank",
+            "prompt": "补上缺少的字母：d_g",
+            "correctAnswer": "o",
+            "optionIds": [
+              "t",
+              "o",
+              "u"
+            ]
+          },
+          {
+            "id": "engine:missing-letter:16:demo-fish",
+            "wordId": "demo-fish",
+            "attempts": 1,
+            "type": "adventure",
+            "variant": "blank",
+            "prompt": "补上缺少的字母：fi_h",
+            "correctAnswer": "s",
+            "optionIds": [
+              "s",
+              "t",
+              "u"
+            ]
+          }
+        ],
+        "currentQuestionIndex": 18,
+        "answers": [
+          {
+            "questionId": "engine:image-word:0:demo-cat",
+            "wordId": "demo-cat",
+            "questionType": "image-word",
+            "skill": "meaning",
+            "correct": true,
+            "answer": "demo-cat",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.127Z",
+            "evidenceId": "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:image-word:0:demo-cat:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:image-word:2:demo-dog",
+            "wordId": "demo-dog",
+            "questionType": "image-word",
+            "skill": "meaning",
+            "correct": true,
+            "answer": "demo-dog",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.127Z",
+            "evidenceId": "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:image-word:2:demo-dog:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:listen-image:1:demo-cat",
+            "wordId": "demo-cat",
+            "questionType": "listen-image",
+            "skill": "listening",
+            "correct": true,
+            "answer": "demo-cat",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.128Z",
+            "evidenceId": "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:listen-image:1:demo-cat:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:image-word:4:demo-bird",
+            "wordId": "demo-bird",
+            "questionType": "image-word",
+            "skill": "meaning",
+            "correct": true,
+            "answer": "demo-bird",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.128Z",
+            "evidenceId": "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:image-word:4:demo-bird:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:image-word:6:demo-fish",
+            "wordId": "demo-fish",
+            "questionType": "image-word",
+            "skill": "meaning",
+            "correct": true,
+            "answer": "demo-fish",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.128Z",
+            "evidenceId": "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:image-word:6:demo-fish:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:listen-image:3:demo-dog",
+            "wordId": "demo-dog",
+            "questionType": "listen-image",
+            "skill": "listening",
+            "correct": true,
+            "answer": "demo-dog",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.129Z",
+            "evidenceId": "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:listen-image:3:demo-dog:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:image-word:8:demo-rabbit",
+            "wordId": "demo-rabbit",
+            "questionType": "image-word",
+            "skill": "meaning",
+            "correct": true,
+            "answer": "demo-rabbit",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.129Z",
+            "evidenceId": "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:image-word:8:demo-rabbit:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:listen-image:5:demo-bird",
+            "wordId": "demo-bird",
+            "questionType": "listen-image",
+            "skill": "listening",
+            "correct": true,
+            "answer": "demo-bird",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.129Z",
+            "evidenceId": "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:listen-image:5:demo-bird:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:listen-image:7:demo-fish",
+            "wordId": "demo-fish",
+            "questionType": "listen-image",
+            "skill": "listening",
+            "correct": true,
+            "answer": "demo-fish",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.130Z",
+            "evidenceId": "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:listen-image:7:demo-fish:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:listen-word:10:planner-pen",
+            "wordId": "planner-pen",
+            "questionType": "listen-word",
+            "skill": "listening",
+            "correct": true,
+            "answer": "planner-pen",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.130Z",
+            "evidenceId": "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:listen-word:10:planner-pen:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:listen-image:9:demo-rabbit",
+            "wordId": "demo-rabbit",
+            "questionType": "listen-image",
+            "skill": "listening",
+            "correct": false,
+            "answer": "demo-bird",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.130Z",
+            "evidenceId": "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:listen-image:9:demo-rabbit:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:listen-image:9:demo-rabbit",
+            "wordId": "demo-rabbit",
+            "questionType": "listen-image",
+            "skill": "listening",
+            "correct": false,
+            "answer": "demo-bird",
+            "attemptNumber": 2,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.131Z",
+            "evidenceId": "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:listen-image:9:demo-rabbit:2",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:sentence-listening:12:planner-pencil",
+            "wordId": "planner-pencil",
+            "questionType": "sentence",
+            "skill": "listening",
+            "correct": true,
+            "answer": "This is my pencil.",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.132Z",
+            "evidenceId": "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:sentence-listening:12:planner-pencil:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:sentence-fill:13:demo-cat",
+            "wordId": "demo-cat",
+            "questionType": "sentence",
+            "skill": "sentence",
+            "correct": true,
+            "answer": "cat",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.132Z",
+            "evidenceId": "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:sentence-fill:13:demo-cat:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:sentence-fill:15:demo-bird",
+            "wordId": "demo-bird",
+            "questionType": "sentence",
+            "skill": "sentence",
+            "correct": true,
+            "answer": "bird",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.133Z",
+            "evidenceId": "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:sentence-fill:15:demo-bird:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:missing-letter:11:planner-book",
+            "wordId": "planner-book",
+            "questionType": "adventure",
+            "skill": "spelling",
+            "correct": true,
+            "answer": "o",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.133Z",
+            "evidenceId": "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:missing-letter:11:planner-book:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:sentence-fill:17:demo-rabbit",
+            "wordId": "demo-rabbit",
+            "questionType": "sentence",
+            "skill": "sentence",
+            "correct": true,
+            "answer": "rabbit",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.133Z",
+            "evidenceId": "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:sentence-fill:17:demo-rabbit:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:missing-letter:14:demo-dog",
+            "wordId": "demo-dog",
+            "questionType": "adventure",
+            "skill": "spelling",
+            "correct": true,
+            "answer": "o",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.134Z",
+            "evidenceId": "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:missing-letter:14:demo-dog:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:missing-letter:16:demo-fish",
+            "wordId": "demo-fish",
+            "questionType": "adventure",
+            "skill": "spelling",
+            "correct": true,
+            "answer": "s",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.134Z",
+            "evidenceId": "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:missing-letter:16:demo-fish:1",
+            "evidenceSource": "recorded"
+          }
+        ],
+        "correctCount": 17,
+        "wrongCount": 1,
+        "rewardClaimed": true,
+        "learnIndex": 5,
+        "autoPlayedWordIds": [],
+        "autoPlayedQuestionIds": [],
+        "autoPlayedFeedbackIds": [],
+        "retryQueue": [
+          {
+            "wordId": "demo-rabbit",
+            "sourceQuestionId": "engine:listen-image:9:demo-rabbit",
+            "questionId": "engine:sentence-fill:17:demo-rabbit",
+            "scheduledIndex": 15,
+            "completed": true,
+            "generation": 1,
+            "outcome": "correct"
+          }
+        ],
+        "retryAddedQuestionIds": [],
+        "retryDeferrals": [],
+        "createdAt": "2026-10-08T13:20:59.125Z",
+        "updatedAt": "2026-10-08T13:20:59.135Z",
+        "reward": {
+          "stars": 3,
+          "coins": 20,
+          "eggGrowth": 1
+        },
+        "completedAt": "2026-10-08T13:20:59.135Z"
+      },
+      {
+        "id": "5ce6f05e-732b-4371-9ea0-cead5921d0e1",
+        "date": "2026-10-08",
+        "courseId": "demo-course",
+        "unitId": "demo-animals",
+        "type": "lesson",
+        "status": "completed",
+        "startedAt": "2026-10-08T13:20:59.175Z",
+        "lessonId": "demo-animals:lesson:2",
+        "firstTimeLessonCompletion": true,
+        "newWordIds": [
+          "planner-panda",
+          "planner-monkey",
+          "planner-tiger",
+          "planner-elephant",
+          "planner-duck"
+        ],
+        "reviewWordIds": [
+          "demo-rabbit",
+          "demo-cat",
+          "demo-dog"
+        ],
+        "stage": "completed",
+        "questionPlan": [
+          {
+            "id": "engine:sentence-listening:10:demo-rabbit",
+            "wordId": "demo-rabbit",
+            "attempts": 1,
+            "type": "sentence",
+            "variant": "listen",
+            "prompt": "听一听，选出听到的句子",
+            "correctAnswer": "This is a rabbit.",
+            "optionIds": [
+              "This is a dog.",
+              "This is a lion.",
+              "This is a rabbit."
+            ],
+            "audioText": "This is a rabbit.",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:chinese-word:0:planner-panda",
+            "wordId": "planner-panda",
+            "attempts": 1,
+            "type": "chinese-word",
+            "prompt": "“熊猫” 的英文是什么？",
+            "correctAnswer": "planner-panda",
+            "optionIds": [
+              "planner-elephant",
+              "demo-cat",
+              "demo-bird",
+              "planner-panda"
+            ],
+            "variant": "choice",
+            "slowAudioEnabled": false
+          },
+          {
+            "id": "engine:chinese-word:2:planner-monkey",
+            "wordId": "planner-monkey",
+            "attempts": 1,
+            "type": "chinese-word",
+            "prompt": "“猴子” 的英文是什么？",
+            "correctAnswer": "planner-monkey",
+            "optionIds": [
+              "planner-mouse",
+              "demo-cat",
+              "planner-monkey",
+              "planner-duck"
+            ],
+            "variant": "choice",
+            "slowAudioEnabled": false
+          },
+          {
+            "id": "engine:listen-word:1:planner-panda",
+            "wordId": "planner-panda",
+            "attempts": 1,
+            "type": "listen-word",
+            "prompt": "听一听，选出听到的单词",
+            "correctAnswer": "planner-panda",
+            "optionIds": [
+              "planner-panda",
+              "planner-bear",
+              "demo-rabbit",
+              "planner-frog"
+            ],
+            "variant": "choice",
+            "audioText": "panda",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:chinese-word:4:planner-tiger",
+            "wordId": "planner-tiger",
+            "attempts": 1,
+            "type": "chinese-word",
+            "prompt": "“老虎” 的英文是什么？",
+            "correctAnswer": "planner-tiger",
+            "optionIds": [
+              "planner-tiger",
+              "demo-bird",
+              "planner-monkey",
+              "demo-dog"
+            ],
+            "variant": "choice",
+            "slowAudioEnabled": false
+          },
+          {
+            "id": "engine:chinese-word:6:planner-elephant",
+            "wordId": "planner-elephant",
+            "attempts": 1,
+            "type": "chinese-word",
+            "prompt": "“大象” 的英文是什么？",
+            "correctAnswer": "planner-elephant",
+            "optionIds": [
+              "demo-dog",
+              "planner-mouse",
+              "planner-elephant",
+              "planner-panda"
+            ],
+            "variant": "choice",
+            "slowAudioEnabled": false
+          },
+          {
+            "id": "engine:listen-word:3:planner-monkey",
+            "wordId": "planner-monkey",
+            "attempts": 1,
+            "type": "listen-word",
+            "prompt": "听一听，选出听到的单词",
+            "correctAnswer": "planner-monkey",
+            "optionIds": [
+              "planner-elephant",
+              "planner-tiger",
+              "planner-lion",
+              "planner-monkey"
+            ],
+            "variant": "choice",
+            "audioText": "monkey",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:chinese-word:8:planner-duck",
+            "wordId": "planner-duck",
+            "attempts": 1,
+            "type": "chinese-word",
+            "prompt": "“鸭子” 的英文是什么？",
+            "correctAnswer": "planner-duck",
+            "optionIds": [
+              "planner-duck",
+              "demo-dog",
+              "planner-mouse",
+              "planner-horse"
+            ],
+            "variant": "choice",
+            "slowAudioEnabled": false
+          },
+          {
+            "id": "engine:listen-word:5:planner-tiger",
+            "wordId": "planner-tiger",
+            "attempts": 1,
+            "type": "listen-word",
+            "prompt": "听一听，选出听到的单词",
+            "correctAnswer": "planner-tiger",
+            "optionIds": [
+              "planner-frog",
+              "planner-mouse",
+              "planner-lion",
+              "planner-tiger"
+            ],
+            "variant": "choice",
+            "audioText": "tiger",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:listen-word:7:planner-elephant",
+            "wordId": "planner-elephant",
+            "attempts": 1,
+            "type": "listen-word",
+            "prompt": "听一听，选出听到的单词",
+            "correctAnswer": "planner-elephant",
+            "optionIds": [
+              "demo-rabbit",
+              "planner-bear",
+              "planner-frog",
+              "planner-elephant"
+            ],
+            "variant": "choice",
+            "audioText": "elephant",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:image-word:11:demo-cat",
+            "wordId": "demo-cat",
+            "attempts": 1,
+            "type": "image-word",
+            "prompt": "看图片，选择正确的单词",
+            "correctAnswer": "demo-cat",
+            "optionIds": [
+              "demo-cat",
+              "planner-duck",
+              "demo-fish",
+              "planner-frog"
+            ],
+            "variant": "visual",
+            "slowAudioEnabled": false
+          },
+          {
+            "id": "engine:listen-word:9:planner-duck",
+            "wordId": "planner-duck",
+            "attempts": 1,
+            "type": "listen-word",
+            "prompt": "听一听，选出听到的单词",
+            "correctAnswer": "planner-duck",
+            "optionIds": [
+              "planner-elephant",
+              "planner-duck",
+              "planner-mouse",
+              "demo-bird"
+            ],
+            "variant": "choice",
+            "audioText": "duck",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:listen-word:13:demo-rabbit",
+            "wordId": "demo-rabbit",
+            "attempts": 1,
+            "type": "listen-word",
+            "prompt": "听一听，选出听到的单词",
+            "correctAnswer": "demo-rabbit",
+            "optionIds": [
+              "demo-rabbit",
+              "planner-bear",
+              "demo-fish",
+              "planner-horse"
+            ],
+            "variant": "choice",
+            "audioText": "rabbit",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:sentence-fill:16:demo-dog",
+            "wordId": "demo-dog",
+            "attempts": 1,
+            "type": "sentence",
+            "variant": "blank",
+            "prompt": "填一填：This is a ____.",
+            "correctAnswer": "dog",
+            "optionIds": [
+              "monkey",
+              "dog",
+              "cat"
+            ]
+          },
+          {
+            "id": "engine:listen-image:14:demo-rabbit",
+            "wordId": "demo-rabbit",
+            "attempts": 1,
+            "type": "adventure",
+            "prompt": "听一听，选出正确图片",
+            "correctAnswer": "demo-rabbit",
+            "optionIds": [
+              "demo-bird",
+              "demo-dog",
+              "demo-rabbit",
+              "demo-cat"
+            ],
+            "variant": "visual",
+            "audioText": "rabbit",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:listen-image:12:demo-dog",
+            "wordId": "demo-dog",
+            "attempts": 1,
+            "type": "adventure",
+            "prompt": "听一听，选出正确图片",
+            "correctAnswer": "demo-dog",
+            "optionIds": [
+              "demo-cat",
+              "demo-fish",
+              "demo-dog",
+              "demo-rabbit"
+            ],
+            "variant": "visual",
+            "audioText": "dog",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:missing-letter:15:demo-cat",
+            "wordId": "demo-cat",
+            "attempts": 1,
+            "type": "adventure",
+            "variant": "blank",
+            "prompt": "补上缺少的字母：c_t",
+            "correctAnswer": "a",
+            "optionIds": [
+              "a",
+              "u",
+              "t"
+            ]
+          },
+          {
+            "id": "engine:missing-letter:17:planner-panda",
+            "wordId": "planner-panda",
+            "attempts": 1,
+            "type": "adventure",
+            "variant": "blank",
+            "prompt": "补上缺少的字母：pa_da",
+            "correctAnswer": "n",
+            "optionIds": [
+              "n",
+              "i",
+              "o"
+            ]
+          }
+        ],
+        "currentQuestionIndex": 18,
+        "answers": [
+          {
+            "questionId": "engine:sentence-listening:10:demo-rabbit",
+            "wordId": "demo-rabbit",
+            "questionType": "sentence",
+            "skill": "listening",
+            "correct": true,
+            "answer": "This is a rabbit.",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.176Z",
+            "evidenceId": "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:sentence-listening:10:demo-rabbit:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:chinese-word:0:planner-panda",
+            "wordId": "planner-panda",
+            "questionType": "chinese-word",
+            "skill": "meaning",
+            "correct": true,
+            "answer": "planner-panda",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.177Z",
+            "evidenceId": "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:chinese-word:0:planner-panda:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:chinese-word:2:planner-monkey",
+            "wordId": "planner-monkey",
+            "questionType": "chinese-word",
+            "skill": "meaning",
+            "correct": true,
+            "answer": "planner-monkey",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.177Z",
+            "evidenceId": "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:chinese-word:2:planner-monkey:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:listen-word:1:planner-panda",
+            "wordId": "planner-panda",
+            "questionType": "listen-word",
+            "skill": "listening",
+            "correct": true,
+            "answer": "planner-panda",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.178Z",
+            "evidenceId": "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:listen-word:1:planner-panda:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:chinese-word:4:planner-tiger",
+            "wordId": "planner-tiger",
+            "questionType": "chinese-word",
+            "skill": "meaning",
+            "correct": true,
+            "answer": "planner-tiger",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.179Z",
+            "evidenceId": "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:chinese-word:4:planner-tiger:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:chinese-word:6:planner-elephant",
+            "wordId": "planner-elephant",
+            "questionType": "chinese-word",
+            "skill": "meaning",
+            "correct": true,
+            "answer": "planner-elephant",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.179Z",
+            "evidenceId": "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:chinese-word:6:planner-elephant:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:listen-word:3:planner-monkey",
+            "wordId": "planner-monkey",
+            "questionType": "listen-word",
+            "skill": "listening",
+            "correct": true,
+            "answer": "planner-monkey",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.180Z",
+            "evidenceId": "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:listen-word:3:planner-monkey:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:chinese-word:8:planner-duck",
+            "wordId": "planner-duck",
+            "questionType": "chinese-word",
+            "skill": "meaning",
+            "correct": true,
+            "answer": "planner-duck",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.180Z",
+            "evidenceId": "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:chinese-word:8:planner-duck:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:listen-word:5:planner-tiger",
+            "wordId": "planner-tiger",
+            "questionType": "listen-word",
+            "skill": "listening",
+            "correct": true,
+            "answer": "planner-tiger",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.181Z",
+            "evidenceId": "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:listen-word:5:planner-tiger:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:listen-word:7:planner-elephant",
+            "wordId": "planner-elephant",
+            "questionType": "listen-word",
+            "skill": "listening",
+            "correct": true,
+            "answer": "planner-elephant",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.181Z",
+            "evidenceId": "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:listen-word:7:planner-elephant:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:image-word:11:demo-cat",
+            "wordId": "demo-cat",
+            "questionType": "image-word",
+            "skill": "meaning",
+            "correct": true,
+            "answer": "demo-cat",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.182Z",
+            "evidenceId": "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:image-word:11:demo-cat:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:listen-word:9:planner-duck",
+            "wordId": "planner-duck",
+            "questionType": "listen-word",
+            "skill": "listening",
+            "correct": true,
+            "answer": "planner-duck",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.182Z",
+            "evidenceId": "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:listen-word:9:planner-duck:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:listen-word:13:demo-rabbit",
+            "wordId": "demo-rabbit",
+            "questionType": "listen-word",
+            "skill": "listening",
+            "correct": true,
+            "answer": "demo-rabbit",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.183Z",
+            "evidenceId": "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:listen-word:13:demo-rabbit:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:sentence-fill:16:demo-dog",
+            "wordId": "demo-dog",
+            "questionType": "sentence",
+            "skill": "sentence",
+            "correct": true,
+            "answer": "dog",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.184Z",
+            "evidenceId": "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:sentence-fill:16:demo-dog:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:listen-image:14:demo-rabbit",
+            "wordId": "demo-rabbit",
+            "questionType": "adventure",
+            "skill": "listening",
+            "correct": true,
+            "answer": "demo-rabbit",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.184Z",
+            "evidenceId": "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:listen-image:14:demo-rabbit:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:listen-image:12:demo-dog",
+            "wordId": "demo-dog",
+            "questionType": "adventure",
+            "skill": "listening",
+            "correct": true,
+            "answer": "demo-dog",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.185Z",
+            "evidenceId": "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:listen-image:12:demo-dog:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:missing-letter:15:demo-cat",
+            "wordId": "demo-cat",
+            "questionType": "adventure",
+            "skill": "spelling",
+            "correct": true,
+            "answer": "a",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.185Z",
+            "evidenceId": "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:missing-letter:15:demo-cat:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:missing-letter:17:planner-panda",
+            "wordId": "planner-panda",
+            "questionType": "adventure",
+            "skill": "spelling",
+            "correct": true,
+            "answer": "n",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.186Z",
+            "evidenceId": "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:missing-letter:17:planner-panda:1",
+            "evidenceSource": "recorded"
+          }
+        ],
+        "correctCount": 18,
+        "wrongCount": 0,
+        "rewardClaimed": true,
+        "learnIndex": 5,
+        "autoPlayedWordIds": [],
+        "autoPlayedQuestionIds": [],
+        "autoPlayedFeedbackIds": [],
+        "retryQueue": [],
+        "retryAddedQuestionIds": [],
+        "retryDeferrals": [],
+        "createdAt": "2026-10-08T13:20:59.175Z",
+        "updatedAt": "2026-10-08T13:20:59.186Z",
+        "reward": {
+          "stars": 3,
+          "coins": 20,
+          "eggGrowth": 0
+        },
+        "completedAt": "2026-10-08T13:20:59.186Z"
+      },
+      {
+        "id": "1bfbee49-1617-4d5d-8378-3b8330821549",
+        "date": "2026-10-08",
+        "courseId": "demo-course",
+        "unitId": "demo-animals",
+        "type": "review",
+        "status": "completed",
+        "startedAt": "2026-10-08T13:20:59.194Z",
+        "firstTimeLessonCompletion": false,
+        "newWordIds": [],
+        "reviewWordIds": [
+          "demo-rabbit",
+          "planner-ruler",
+          "planner-desk",
+          "planner-monkey",
+          "planner-tiger",
+          "planner-elephant",
+          "planner-duck",
+          "demo-bird"
+        ],
+        "stage": "completed",
+        "questionPlan": [
+          {
+            "id": "engine:listen-word:0:demo-rabbit",
+            "wordId": "demo-rabbit",
+            "attempts": 1,
+            "type": "listen-word",
+            "prompt": "听一听，选出听到的单词",
+            "correctAnswer": "demo-rabbit",
+            "optionIds": [
+              "demo-rabbit",
+              "demo-dog",
+              "planner-tiger",
+              "planner-mouse"
+            ],
+            "variant": "choice",
+            "audioText": "rabbit",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:image-word:7:demo-bird",
+            "wordId": "demo-bird",
+            "attempts": 1,
+            "type": "image-word",
+            "prompt": "看图片，选择正确的单词",
+            "correctAnswer": "demo-bird",
+            "optionIds": [
+              "demo-bird",
+              "planner-elephant",
+              "demo-cat",
+              "planner-lion"
+            ],
+            "variant": "visual",
+            "slowAudioEnabled": false
+          },
+          {
+            "id": "engine:chinese-word:3:planner-monkey",
+            "wordId": "planner-monkey",
+            "attempts": 1,
+            "type": "chinese-word",
+            "prompt": "“猴子” 的英文是什么？",
+            "correctAnswer": "planner-monkey",
+            "optionIds": [
+              "planner-horse",
+              "planner-bear",
+              "planner-panda",
+              "planner-monkey"
+            ],
+            "variant": "choice",
+            "slowAudioEnabled": false
+          },
+          {
+            "id": "engine:sentence-fill:4:planner-tiger",
+            "wordId": "planner-tiger",
+            "attempts": 1,
+            "type": "sentence",
+            "variant": "blank",
+            "prompt": "填一填：This is a ____.",
+            "correctAnswer": "tiger",
+            "optionIds": [
+              "monkey",
+              "tiger",
+              "frog"
+            ]
+          },
+          {
+            "id": "engine:sentence-order:5:planner-elephant",
+            "wordId": "planner-elephant",
+            "attempts": 1,
+            "type": "sentence",
+            "variant": "order",
+            "prompt": "按顺序点词块，拼出句子",
+            "correctAnswer": "[\"This\",\"is\",\"an\",\"elephant.\"]",
+            "optionIds": [
+              "an",
+              "is",
+              "This",
+              "elephant."
+            ],
+            "audioText": "This is an elephant.",
+            "slowAudioEnabled": true,
+            "chineseClue": "这是一只大象。",
+            "sentenceScaffold": "bilingual"
+          },
+          {
+            "id": "engine:sentence-listening:6:planner-duck",
+            "wordId": "planner-duck",
+            "attempts": 1,
+            "type": "sentence",
+            "variant": "listen",
+            "prompt": "听一听，选出听到的句子",
+            "correctAnswer": "This is a duck.",
+            "optionIds": [
+              "This is a dog.",
+              "This is a duck.",
+              "This is a tiger."
+            ],
+            "audioText": "This is a duck.",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:missing-letter:1:planner-ruler",
+            "wordId": "planner-ruler",
+            "attempts": 1,
+            "type": "spell",
+            "variant": "blank",
+            "prompt": "补上缺少的字母：ru_er",
+            "correctAnswer": "l",
+            "optionIds": [
+              "a",
+              "l",
+              "e"
+            ]
+          },
+          {
+            "id": "engine:sentence-listening:2:planner-desk",
+            "wordId": "planner-desk",
+            "attempts": 1,
+            "type": "sentence",
+            "variant": "listen",
+            "prompt": "听一听，选出听到的句子",
+            "correctAnswer": "This is my desk.",
+            "optionIds": [
+              "This is my ruler.",
+              "This is my book.",
+              "This is my desk."
+            ],
+            "audioText": "This is my desk.",
+            "slowAudioEnabled": true
+          }
+        ],
+        "currentQuestionIndex": 8,
+        "answers": [
+          {
+            "questionId": "engine:listen-word:0:demo-rabbit",
+            "wordId": "demo-rabbit",
+            "questionType": "listen-word",
+            "skill": "listening",
+            "correct": true,
+            "answer": "demo-rabbit",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.195Z",
+            "evidenceId": "1bfbee49-1617-4d5d-8378-3b8330821549:engine:listen-word:0:demo-rabbit:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:image-word:7:demo-bird",
+            "wordId": "demo-bird",
+            "questionType": "image-word",
+            "skill": "meaning",
+            "correct": true,
+            "answer": "demo-bird",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.195Z",
+            "evidenceId": "1bfbee49-1617-4d5d-8378-3b8330821549:engine:image-word:7:demo-bird:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:chinese-word:3:planner-monkey",
+            "wordId": "planner-monkey",
+            "questionType": "chinese-word",
+            "skill": "meaning",
+            "correct": true,
+            "answer": "planner-monkey",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.196Z",
+            "evidenceId": "1bfbee49-1617-4d5d-8378-3b8330821549:engine:chinese-word:3:planner-monkey:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:sentence-fill:4:planner-tiger",
+            "wordId": "planner-tiger",
+            "questionType": "sentence",
+            "skill": "sentence",
+            "correct": true,
+            "answer": "tiger",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.197Z",
+            "evidenceId": "1bfbee49-1617-4d5d-8378-3b8330821549:engine:sentence-fill:4:planner-tiger:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:sentence-order:5:planner-elephant",
+            "wordId": "planner-elephant",
+            "questionType": "sentence",
+            "skill": "sentence",
+            "correct": true,
+            "answer": "[\"This\",\"is\",\"an\",\"elephant.\"]",
+            "attemptNumber": 1,
+            "hintUsed": true,
+            "answeredAt": "2026-10-08T13:20:59.197Z",
+            "evidenceId": "1bfbee49-1617-4d5d-8378-3b8330821549:engine:sentence-order:5:planner-elephant:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:sentence-listening:6:planner-duck",
+            "wordId": "planner-duck",
+            "questionType": "sentence",
+            "skill": "listening",
+            "correct": true,
+            "answer": "This is a duck.",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.198Z",
+            "evidenceId": "1bfbee49-1617-4d5d-8378-3b8330821549:engine:sentence-listening:6:planner-duck:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:missing-letter:1:planner-ruler",
+            "wordId": "planner-ruler",
+            "questionType": "spell",
+            "skill": "spelling",
+            "correct": true,
+            "answer": "l",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.199Z",
+            "evidenceId": "1bfbee49-1617-4d5d-8378-3b8330821549:engine:missing-letter:1:planner-ruler:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:sentence-listening:2:planner-desk",
+            "wordId": "planner-desk",
+            "questionType": "sentence",
+            "skill": "listening",
+            "correct": true,
+            "answer": "This is my desk.",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.199Z",
+            "evidenceId": "1bfbee49-1617-4d5d-8378-3b8330821549:engine:sentence-listening:2:planner-desk:1",
+            "evidenceSource": "recorded"
+          }
+        ],
+        "correctCount": 8,
+        "wrongCount": 0,
+        "rewardClaimed": true,
+        "learnIndex": 0,
+        "autoPlayedWordIds": [],
+        "autoPlayedQuestionIds": [],
+        "autoPlayedFeedbackIds": [],
+        "retryQueue": [],
+        "retryAddedQuestionIds": [],
+        "retryDeferrals": [],
+        "createdAt": "2026-10-08T13:20:59.194Z",
+        "updatedAt": "2026-10-08T13:20:59.200Z",
+        "reward": {
+          "stars": 1,
+          "coins": 5,
+          "eggGrowth": 0
+        },
+        "completedAt": "2026-10-08T13:20:59.200Z"
+      },
+      {
+        "id": "39adae26-8133-41d4-8237-28f0b95cba09",
+        "date": "2026-10-08",
+        "courseId": "demo-course",
+        "unitId": "demo-animals",
+        "type": "lesson",
+        "status": "completed",
+        "startedAt": "2026-10-08T13:20:59.235Z",
+        "lessonId": "demo-animals:lesson:3",
+        "firstTimeLessonCompletion": true,
+        "newWordIds": [
+          "planner-bear",
+          "planner-lion",
+          "planner-frog",
+          "planner-horse",
+          "planner-mouse"
+        ],
+        "reviewWordIds": [
+          "demo-rabbit",
+          "planner-elephant",
+          "planner-tiger"
+        ],
+        "stage": "completed",
+        "questionPlan": [
+          {
+            "id": "engine:sentence-listening:10:demo-rabbit",
+            "wordId": "demo-rabbit",
+            "attempts": 1,
+            "type": "sentence",
+            "variant": "listen",
+            "prompt": "听一听，选出听到的句子",
+            "correctAnswer": "This is a rabbit.",
+            "optionIds": [
+              "This is a dog.",
+              "This is a lion.",
+              "This is a rabbit."
+            ],
+            "audioText": "This is a rabbit.",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:chinese-word:0:planner-bear",
+            "wordId": "planner-bear",
+            "attempts": 1,
+            "type": "chinese-word",
+            "prompt": "“熊” 的英文是什么？",
+            "correctAnswer": "planner-bear",
+            "optionIds": [
+              "planner-mouse",
+              "demo-dog",
+              "planner-duck",
+              "planner-bear"
+            ],
+            "variant": "choice",
+            "slowAudioEnabled": false
+          },
+          {
+            "id": "engine:chinese-word:2:planner-lion",
+            "wordId": "planner-lion",
+            "attempts": 1,
+            "type": "chinese-word",
+            "prompt": "“狮子” 的英文是什么？",
+            "correctAnswer": "planner-lion",
+            "optionIds": [
+              "planner-tiger",
+              "planner-lion",
+              "demo-dog",
+              "planner-mouse"
+            ],
+            "variant": "choice",
+            "slowAudioEnabled": false
+          },
+          {
+            "id": "engine:listen-word:1:planner-bear",
+            "wordId": "planner-bear",
+            "attempts": 1,
+            "type": "listen-word",
+            "prompt": "听一听，选出听到的单词",
+            "correctAnswer": "planner-bear",
+            "optionIds": [
+              "planner-duck",
+              "planner-panda",
+              "planner-bear",
+              "demo-fish"
+            ],
+            "variant": "choice",
+            "audioText": "bear",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:chinese-word:4:planner-frog",
+            "wordId": "planner-frog",
+            "attempts": 1,
+            "type": "chinese-word",
+            "prompt": "“青蛙” 的英文是什么？",
+            "correctAnswer": "planner-frog",
+            "optionIds": [
+              "planner-tiger",
+              "planner-mouse",
+              "planner-elephant",
+              "planner-frog"
+            ],
+            "variant": "choice",
+            "slowAudioEnabled": false
+          },
+          {
+            "id": "engine:chinese-word:6:planner-horse",
+            "wordId": "planner-horse",
+            "attempts": 1,
+            "type": "chinese-word",
+            "prompt": "“马” 的英文是什么？",
+            "correctAnswer": "planner-horse",
+            "optionIds": [
+              "planner-horse",
+              "demo-rabbit",
+              "planner-elephant",
+              "planner-duck"
+            ],
+            "variant": "choice",
+            "slowAudioEnabled": false
+          },
+          {
+            "id": "engine:listen-word:3:planner-lion",
+            "wordId": "planner-lion",
+            "attempts": 1,
+            "type": "listen-word",
+            "prompt": "听一听，选出听到的单词",
+            "correctAnswer": "planner-lion",
+            "optionIds": [
+              "planner-lion",
+              "planner-tiger",
+              "planner-duck",
+              "planner-monkey"
+            ],
+            "variant": "choice",
+            "audioText": "lion",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:chinese-word:8:planner-mouse",
+            "wordId": "planner-mouse",
+            "attempts": 1,
+            "type": "chinese-word",
+            "prompt": "“老鼠” 的英文是什么？",
+            "correctAnswer": "planner-mouse",
+            "optionIds": [
+              "planner-mouse",
+              "demo-rabbit",
+              "planner-horse",
+              "planner-panda"
+            ],
+            "variant": "choice",
+            "slowAudioEnabled": false
+          },
+          {
+            "id": "engine:listen-word:5:planner-frog",
+            "wordId": "planner-frog",
+            "attempts": 1,
+            "type": "listen-word",
+            "prompt": "听一听，选出听到的单词",
+            "correctAnswer": "planner-frog",
+            "optionIds": [
+              "planner-bear",
+              "planner-mouse",
+              "planner-frog",
+              "demo-dog"
+            ],
+            "variant": "choice",
+            "audioText": "frog",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:listen-word:7:planner-horse",
+            "wordId": "planner-horse",
+            "attempts": 1,
+            "type": "listen-word",
+            "prompt": "听一听，选出听到的单词",
+            "correctAnswer": "planner-horse",
+            "optionIds": [
+              "planner-monkey",
+              "planner-elephant",
+              "planner-tiger",
+              "planner-horse"
+            ],
+            "variant": "choice",
+            "audioText": "horse",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:sentence-listening:12:planner-tiger",
+            "wordId": "planner-tiger",
+            "attempts": 1,
+            "type": "sentence",
+            "variant": "listen",
+            "prompt": "听一听，选出听到的句子",
+            "correctAnswer": "This is a tiger.",
+            "optionIds": [
+              "This is a tiger.",
+              "This is a dog.",
+              "This is a frog."
+            ],
+            "audioText": "This is a tiger.",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:listen-word:9:planner-mouse",
+            "wordId": "planner-mouse",
+            "attempts": 1,
+            "type": "listen-word",
+            "prompt": "听一听，选出听到的单词",
+            "correctAnswer": "planner-mouse",
+            "optionIds": [
+              "demo-dog",
+              "demo-bird",
+              "planner-monkey",
+              "planner-mouse"
+            ],
+            "variant": "choice",
+            "audioText": "mouse",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:sentence-order:15:planner-elephant",
+            "wordId": "planner-elephant",
+            "attempts": 1,
+            "type": "sentence",
+            "variant": "order",
+            "prompt": "按顺序点词块，拼出句子",
+            "correctAnswer": "[\"This\",\"is\",\"an\",\"elephant.\"]",
+            "optionIds": [
+              "This",
+              "elephant.",
+              "is",
+              "an"
+            ],
+            "audioText": "This is an elephant.",
+            "slowAudioEnabled": true,
+            "chineseClue": "这是一只大象。",
+            "sentenceScaffold": "bilingual"
+          },
+          {
+            "id": "engine:sentence-fill:16:planner-bear",
+            "wordId": "planner-bear",
+            "attempts": 1,
+            "type": "sentence",
+            "variant": "blank",
+            "prompt": "填一填：This is a ____.",
+            "correctAnswer": "bear",
+            "optionIds": [
+              "panda",
+              "bear",
+              "bird"
+            ]
+          },
+          {
+            "id": "engine:missing-letter:11:planner-elephant",
+            "wordId": "planner-elephant",
+            "attempts": 1,
+            "type": "adventure",
+            "variant": "blank",
+            "prompt": "补上缺少的字母：elep_ant",
+            "correctAnswer": "h",
+            "optionIds": [
+              "r",
+              "h",
+              "u"
+            ]
+          },
+          {
+            "id": "engine:listen-word:17:demo-rabbit",
+            "wordId": "demo-rabbit",
+            "attempts": 1,
+            "type": "listen-word",
+            "prompt": "听一听，选出听到的单词",
+            "correctAnswer": "demo-rabbit",
+            "optionIds": [
+              "demo-rabbit",
+              "planner-tiger",
+              "planner-horse",
+              "demo-dog"
+            ],
+            "variant": "choice",
+            "audioText": "rabbit",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:missing-letter:14:planner-tiger",
+            "wordId": "planner-tiger",
+            "attempts": 1,
+            "type": "adventure",
+            "variant": "blank",
+            "prompt": "补上缺少的字母：ti_er",
+            "correctAnswer": "g",
+            "optionIds": [
+              "g",
+              "t",
+              "u"
+            ]
+          },
+          {
+            "id": "engine:missing-letter:13:demo-rabbit",
+            "wordId": "demo-rabbit",
+            "attempts": 1,
+            "type": "adventure",
+            "variant": "blank",
+            "prompt": "补上缺少的字母：rab_it",
+            "correctAnswer": "b",
+            "optionIds": [
+              "e",
+              "b",
+              "a"
+            ]
+          }
+        ],
+        "currentQuestionIndex": 18,
+        "answers": [
+          {
+            "questionId": "engine:sentence-listening:10:demo-rabbit",
+            "wordId": "demo-rabbit",
+            "questionType": "sentence",
+            "skill": "listening",
+            "correct": true,
+            "answer": "This is a rabbit.",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.237Z",
+            "evidenceId": "39adae26-8133-41d4-8237-28f0b95cba09:engine:sentence-listening:10:demo-rabbit:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:chinese-word:0:planner-bear",
+            "wordId": "planner-bear",
+            "questionType": "chinese-word",
+            "skill": "meaning",
+            "correct": true,
+            "answer": "planner-bear",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.238Z",
+            "evidenceId": "39adae26-8133-41d4-8237-28f0b95cba09:engine:chinese-word:0:planner-bear:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:chinese-word:2:planner-lion",
+            "wordId": "planner-lion",
+            "questionType": "chinese-word",
+            "skill": "meaning",
+            "correct": true,
+            "answer": "planner-lion",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.239Z",
+            "evidenceId": "39adae26-8133-41d4-8237-28f0b95cba09:engine:chinese-word:2:planner-lion:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:listen-word:1:planner-bear",
+            "wordId": "planner-bear",
+            "questionType": "listen-word",
+            "skill": "listening",
+            "correct": true,
+            "answer": "planner-bear",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.240Z",
+            "evidenceId": "39adae26-8133-41d4-8237-28f0b95cba09:engine:listen-word:1:planner-bear:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:chinese-word:4:planner-frog",
+            "wordId": "planner-frog",
+            "questionType": "chinese-word",
+            "skill": "meaning",
+            "correct": true,
+            "answer": "planner-frog",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.241Z",
+            "evidenceId": "39adae26-8133-41d4-8237-28f0b95cba09:engine:chinese-word:4:planner-frog:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:chinese-word:6:planner-horse",
+            "wordId": "planner-horse",
+            "questionType": "chinese-word",
+            "skill": "meaning",
+            "correct": true,
+            "answer": "planner-horse",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.242Z",
+            "evidenceId": "39adae26-8133-41d4-8237-28f0b95cba09:engine:chinese-word:6:planner-horse:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:listen-word:3:planner-lion",
+            "wordId": "planner-lion",
+            "questionType": "listen-word",
+            "skill": "listening",
+            "correct": true,
+            "answer": "planner-lion",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.242Z",
+            "evidenceId": "39adae26-8133-41d4-8237-28f0b95cba09:engine:listen-word:3:planner-lion:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:chinese-word:8:planner-mouse",
+            "wordId": "planner-mouse",
+            "questionType": "chinese-word",
+            "skill": "meaning",
+            "correct": true,
+            "answer": "planner-mouse",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.243Z",
+            "evidenceId": "39adae26-8133-41d4-8237-28f0b95cba09:engine:chinese-word:8:planner-mouse:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:listen-word:5:planner-frog",
+            "wordId": "planner-frog",
+            "questionType": "listen-word",
+            "skill": "listening",
+            "correct": true,
+            "answer": "planner-frog",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.244Z",
+            "evidenceId": "39adae26-8133-41d4-8237-28f0b95cba09:engine:listen-word:5:planner-frog:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:listen-word:7:planner-horse",
+            "wordId": "planner-horse",
+            "questionType": "listen-word",
+            "skill": "listening",
+            "correct": true,
+            "answer": "planner-horse",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.245Z",
+            "evidenceId": "39adae26-8133-41d4-8237-28f0b95cba09:engine:listen-word:7:planner-horse:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:sentence-listening:12:planner-tiger",
+            "wordId": "planner-tiger",
+            "questionType": "sentence",
+            "skill": "listening",
+            "correct": true,
+            "answer": "This is a tiger.",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.246Z",
+            "evidenceId": "39adae26-8133-41d4-8237-28f0b95cba09:engine:sentence-listening:12:planner-tiger:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:listen-word:9:planner-mouse",
+            "wordId": "planner-mouse",
+            "questionType": "listen-word",
+            "skill": "listening",
+            "correct": true,
+            "answer": "planner-mouse",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.247Z",
+            "evidenceId": "39adae26-8133-41d4-8237-28f0b95cba09:engine:listen-word:9:planner-mouse:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:sentence-order:15:planner-elephant",
+            "wordId": "planner-elephant",
+            "questionType": "sentence",
+            "skill": "sentence",
+            "correct": true,
+            "answer": "[\"This\",\"is\",\"an\",\"elephant.\"]",
+            "attemptNumber": 1,
+            "hintUsed": true,
+            "answeredAt": "2026-10-08T13:20:59.248Z",
+            "evidenceId": "39adae26-8133-41d4-8237-28f0b95cba09:engine:sentence-order:15:planner-elephant:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:sentence-fill:16:planner-bear",
+            "wordId": "planner-bear",
+            "questionType": "sentence",
+            "skill": "sentence",
+            "correct": true,
+            "answer": "bear",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.249Z",
+            "evidenceId": "39adae26-8133-41d4-8237-28f0b95cba09:engine:sentence-fill:16:planner-bear:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:missing-letter:11:planner-elephant",
+            "wordId": "planner-elephant",
+            "questionType": "adventure",
+            "skill": "spelling",
+            "correct": true,
+            "answer": "h",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.250Z",
+            "evidenceId": "39adae26-8133-41d4-8237-28f0b95cba09:engine:missing-letter:11:planner-elephant:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:listen-word:17:demo-rabbit",
+            "wordId": "demo-rabbit",
+            "questionType": "listen-word",
+            "skill": "listening",
+            "correct": true,
+            "answer": "demo-rabbit",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.250Z",
+            "evidenceId": "39adae26-8133-41d4-8237-28f0b95cba09:engine:listen-word:17:demo-rabbit:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:missing-letter:14:planner-tiger",
+            "wordId": "planner-tiger",
+            "questionType": "adventure",
+            "skill": "spelling",
+            "correct": true,
+            "answer": "g",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.251Z",
+            "evidenceId": "39adae26-8133-41d4-8237-28f0b95cba09:engine:missing-letter:14:planner-tiger:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:missing-letter:13:demo-rabbit",
+            "wordId": "demo-rabbit",
+            "questionType": "adventure",
+            "skill": "spelling",
+            "correct": true,
+            "answer": "b",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.252Z",
+            "evidenceId": "39adae26-8133-41d4-8237-28f0b95cba09:engine:missing-letter:13:demo-rabbit:1",
+            "evidenceSource": "recorded"
+          }
+        ],
+        "correctCount": 18,
+        "wrongCount": 0,
+        "rewardClaimed": true,
+        "learnIndex": 5,
+        "autoPlayedWordIds": [],
+        "autoPlayedQuestionIds": [],
+        "autoPlayedFeedbackIds": [],
+        "retryQueue": [],
+        "retryAddedQuestionIds": [],
+        "retryDeferrals": [],
+        "createdAt": "2026-10-08T13:20:59.235Z",
+        "updatedAt": "2026-10-08T13:20:59.253Z",
+        "reward": {
+          "stars": 3,
+          "coins": 20,
+          "eggGrowth": 0
+        },
+        "completedAt": "2026-10-08T13:20:59.253Z"
+      },
+      {
+        "id": "41ca5cad-0704-43dc-ad6c-adf351c3091d",
+        "date": "2026-10-08",
+        "courseId": "demo-course",
+        "unitId": "planner-school",
+        "type": "practice",
+        "status": "completed",
+        "startedAt": "2026-10-08T13:20:59.262Z",
+        "firstTimeLessonCompletion": false,
+        "newWordIds": [],
+        "reviewWordIds": [
+          "planner-pen",
+          "planner-book",
+          "planner-pencil",
+          "planner-ruler",
+          "planner-desk"
+        ],
+        "stage": "completed",
+        "questionPlan": [
+          {
+            "id": "engine:listen-word:1:planner-book",
+            "wordId": "planner-book",
+            "attempts": 1,
+            "type": "listen-word",
+            "prompt": "听一听，选出听到的单词",
+            "correctAnswer": "planner-book",
+            "optionIds": [
+              "planner-pencil",
+              "planner-book",
+              "planner-ruler",
+              "planner-pen"
+            ],
+            "variant": "choice",
+            "audioText": "book",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:missing-letter:0:planner-pen",
+            "wordId": "planner-pen",
+            "attempts": 1,
+            "type": "spell",
+            "variant": "blank",
+            "prompt": "补上缺少的字母：p_n",
+            "correctAnswer": "e",
+            "optionIds": [
+              "i",
+              "e",
+              "o"
+            ]
+          },
+          {
+            "id": "engine:sentence-listening:3:planner-ruler",
+            "wordId": "planner-ruler",
+            "attempts": 1,
+            "type": "sentence",
+            "variant": "listen",
+            "prompt": "听一听，选出听到的句子",
+            "correctAnswer": "This is my ruler.",
+            "optionIds": [
+              "This is my pencil.",
+              "This is my ruler.",
+              "This is my book."
+            ],
+            "audioText": "This is my ruler.",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:chinese-word:2:planner-pencil",
+            "wordId": "planner-pencil",
+            "attempts": 1,
+            "type": "chinese-word",
+            "prompt": "“铅笔” 的英文是什么？",
+            "correctAnswer": "planner-pencil",
+            "optionIds": [
+              "planner-desk",
+              "planner-ruler",
+              "planner-pencil",
+              "planner-pen"
+            ],
+            "variant": "choice",
+            "slowAudioEnabled": false
+          },
+          {
+            "id": "engine:sentence-order:4:planner-desk",
+            "wordId": "planner-desk",
+            "attempts": 1,
+            "type": "sentence",
+            "variant": "order",
+            "prompt": "按顺序点词块，拼出句子",
+            "correctAnswer": "[\"This\",\"is\",\"my\",\"desk.\"]",
+            "optionIds": [
+              "desk.",
+              "my",
+              "is",
+              "This"
+            ],
+            "audioText": "This is my desk.",
+            "slowAudioEnabled": true,
+            "chineseClue": "这是我的书桌。",
+            "sentenceScaffold": "audio"
+          },
+          {
+            "id": "engine:missing-letter:5:planner-pencil",
+            "wordId": "planner-pencil",
+            "attempts": 1,
+            "type": "spell",
+            "variant": "blank",
+            "prompt": "补上缺少的字母：pen_il",
+            "correctAnswer": "c",
+            "optionIds": [
+              "i",
+              "c",
+              "n"
+            ]
+          }
+        ],
+        "currentQuestionIndex": 6,
+        "answers": [
+          {
+            "questionId": "engine:listen-word:1:planner-book",
+            "wordId": "planner-book",
+            "questionType": "listen-word",
+            "skill": "listening",
+            "correct": true,
+            "answer": "planner-book",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.263Z",
+            "evidenceId": "41ca5cad-0704-43dc-ad6c-adf351c3091d:engine:listen-word:1:planner-book:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:missing-letter:0:planner-pen",
+            "wordId": "planner-pen",
+            "questionType": "spell",
+            "skill": "spelling",
+            "correct": true,
+            "answer": "e",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.264Z",
+            "evidenceId": "41ca5cad-0704-43dc-ad6c-adf351c3091d:engine:missing-letter:0:planner-pen:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:sentence-listening:3:planner-ruler",
+            "wordId": "planner-ruler",
+            "questionType": "sentence",
+            "skill": "listening",
+            "correct": true,
+            "answer": "This is my ruler.",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.265Z",
+            "evidenceId": "41ca5cad-0704-43dc-ad6c-adf351c3091d:engine:sentence-listening:3:planner-ruler:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:chinese-word:2:planner-pencil",
+            "wordId": "planner-pencil",
+            "questionType": "chinese-word",
+            "skill": "meaning",
+            "correct": true,
+            "answer": "planner-pencil",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.266Z",
+            "evidenceId": "41ca5cad-0704-43dc-ad6c-adf351c3091d:engine:chinese-word:2:planner-pencil:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:sentence-order:4:planner-desk",
+            "wordId": "planner-desk",
+            "questionType": "sentence",
+            "skill": "sentence",
+            "correct": true,
+            "answer": "[\"This\",\"is\",\"my\",\"desk.\"]",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.267Z",
+            "evidenceId": "41ca5cad-0704-43dc-ad6c-adf351c3091d:engine:sentence-order:4:planner-desk:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:missing-letter:5:planner-pencil",
+            "wordId": "planner-pencil",
+            "questionType": "spell",
+            "skill": "spelling",
+            "correct": true,
+            "answer": "c",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.268Z",
+            "evidenceId": "41ca5cad-0704-43dc-ad6c-adf351c3091d:engine:missing-letter:5:planner-pencil:1",
+            "evidenceSource": "recorded"
+          }
+        ],
+        "correctCount": 6,
+        "wrongCount": 0,
+        "rewardClaimed": true,
+        "learnIndex": 0,
+        "autoPlayedWordIds": [],
+        "autoPlayedQuestionIds": [],
+        "autoPlayedFeedbackIds": [],
+        "retryQueue": [],
+        "retryAddedQuestionIds": [],
+        "retryDeferrals": [],
+        "createdAt": "2026-10-08T13:20:59.262Z",
+        "updatedAt": "2026-10-08T13:20:59.269Z",
+        "reward": {
+          "stars": 1,
+          "coins": 5,
+          "eggGrowth": 0
+        },
+        "completedAt": "2026-10-08T13:20:59.269Z"
+      },
+      {
+        "id": "13d69cc9-4c06-483b-96de-512e314ce3bc",
+        "date": "2026-10-08",
+        "courseId": "demo-course",
+        "unitId": "demo-animals",
+        "type": "unit-review",
+        "status": "completed",
+        "startedAt": "2026-10-08T13:20:59.276Z",
+        "firstTimeLessonCompletion": false,
+        "newWordIds": [],
+        "reviewWordIds": [
+          "demo-rabbit",
+          "planner-lion",
+          "planner-frog",
+          "demo-fish",
+          "demo-cat",
+          "demo-dog",
+          "planner-panda",
+          "demo-bird"
+        ],
+        "stage": "completed",
+        "questionPlan": [
+          {
+            "id": "engine:listen-image:0:demo-rabbit",
+            "wordId": "demo-rabbit",
+            "attempts": 1,
+            "type": "listen-image",
+            "prompt": "听一听，选出正确图片",
+            "correctAnswer": "demo-rabbit",
+            "optionIds": [
+              "demo-bird",
+              "demo-rabbit",
+              "demo-fish",
+              "demo-dog"
+            ],
+            "variant": "visual",
+            "audioText": "rabbit",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:image-word:3:demo-fish",
+            "wordId": "demo-fish",
+            "attempts": 1,
+            "type": "image-word",
+            "prompt": "看图片，选择正确的单词",
+            "correctAnswer": "demo-fish",
+            "optionIds": [
+              "planner-tiger",
+              "demo-fish",
+              "planner-panda",
+              "planner-frog"
+            ],
+            "variant": "visual",
+            "slowAudioEnabled": false
+          },
+          {
+            "id": "engine:listen-word:4:demo-cat",
+            "wordId": "demo-cat",
+            "attempts": 1,
+            "type": "listen-word",
+            "prompt": "听一听，选出听到的单词",
+            "correctAnswer": "demo-cat",
+            "optionIds": [
+              "demo-cat",
+              "planner-panda",
+              "demo-rabbit",
+              "planner-horse"
+            ],
+            "variant": "choice",
+            "audioText": "cat",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:sentence-listening:1:planner-lion",
+            "wordId": "planner-lion",
+            "attempts": 1,
+            "type": "sentence",
+            "variant": "listen",
+            "prompt": "听一听，选出听到的句子",
+            "correctAnswer": "This is a lion.",
+            "optionIds": [
+              "This is a duck.",
+              "This is a lion.",
+              "This is a bird."
+            ],
+            "audioText": "This is a lion.",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:image-word:5:demo-dog",
+            "wordId": "demo-dog",
+            "attempts": 1,
+            "type": "image-word",
+            "prompt": "看图片，选择正确的单词",
+            "correctAnswer": "demo-dog",
+            "optionIds": [
+              "demo-cat",
+              "demo-dog",
+              "planner-panda",
+              "planner-horse"
+            ],
+            "variant": "visual",
+            "slowAudioEnabled": false
+          },
+          {
+            "id": "engine:chinese-word:2:planner-frog",
+            "wordId": "planner-frog",
+            "attempts": 1,
+            "type": "chinese-word",
+            "prompt": "“青蛙” 的英文是什么？",
+            "correctAnswer": "planner-frog",
+            "optionIds": [
+              "planner-elephant",
+              "planner-frog",
+              "planner-lion",
+              "demo-dog"
+            ],
+            "variant": "choice",
+            "slowAudioEnabled": false
+          },
+          {
+            "id": "engine:listen-image:7:demo-bird",
+            "wordId": "demo-bird",
+            "attempts": 1,
+            "type": "listen-image",
+            "prompt": "听一听，选出正确图片",
+            "correctAnswer": "demo-bird",
+            "optionIds": [
+              "demo-dog",
+              "demo-cat",
+              "demo-fish",
+              "demo-bird"
+            ],
+            "variant": "visual",
+            "audioText": "bird",
+            "slowAudioEnabled": true
+          },
+          {
+            "id": "engine:sentence-fill:6:planner-panda",
+            "wordId": "planner-panda",
+            "attempts": 1,
+            "type": "sentence",
+            "variant": "blank",
+            "prompt": "填一填：This is a ____.",
+            "correctAnswer": "panda",
+            "optionIds": [
+              "panda",
+              "monkey",
+              "tiger"
+            ]
+          }
+        ],
+        "currentQuestionIndex": 8,
+        "answers": [
+          {
+            "questionId": "engine:listen-image:0:demo-rabbit",
+            "wordId": "demo-rabbit",
+            "questionType": "listen-image",
+            "skill": "listening",
+            "correct": true,
+            "answer": "demo-rabbit",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.277Z",
+            "evidenceId": "13d69cc9-4c06-483b-96de-512e314ce3bc:engine:listen-image:0:demo-rabbit:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:image-word:3:demo-fish",
+            "wordId": "demo-fish",
+            "questionType": "image-word",
+            "skill": "meaning",
+            "correct": true,
+            "answer": "demo-fish",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.278Z",
+            "evidenceId": "13d69cc9-4c06-483b-96de-512e314ce3bc:engine:image-word:3:demo-fish:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:listen-word:4:demo-cat",
+            "wordId": "demo-cat",
+            "questionType": "listen-word",
+            "skill": "listening",
+            "correct": true,
+            "answer": "demo-cat",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.279Z",
+            "evidenceId": "13d69cc9-4c06-483b-96de-512e314ce3bc:engine:listen-word:4:demo-cat:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:sentence-listening:1:planner-lion",
+            "wordId": "planner-lion",
+            "questionType": "sentence",
+            "skill": "listening",
+            "correct": true,
+            "answer": "This is a lion.",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.280Z",
+            "evidenceId": "13d69cc9-4c06-483b-96de-512e314ce3bc:engine:sentence-listening:1:planner-lion:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:image-word:5:demo-dog",
+            "wordId": "demo-dog",
+            "questionType": "image-word",
+            "skill": "meaning",
+            "correct": true,
+            "answer": "demo-dog",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.281Z",
+            "evidenceId": "13d69cc9-4c06-483b-96de-512e314ce3bc:engine:image-word:5:demo-dog:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:chinese-word:2:planner-frog",
+            "wordId": "planner-frog",
+            "questionType": "chinese-word",
+            "skill": "meaning",
+            "correct": true,
+            "answer": "planner-frog",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.282Z",
+            "evidenceId": "13d69cc9-4c06-483b-96de-512e314ce3bc:engine:chinese-word:2:planner-frog:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:listen-image:7:demo-bird",
+            "wordId": "demo-bird",
+            "questionType": "listen-image",
+            "skill": "listening",
+            "correct": true,
+            "answer": "demo-bird",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.283Z",
+            "evidenceId": "13d69cc9-4c06-483b-96de-512e314ce3bc:engine:listen-image:7:demo-bird:1",
+            "evidenceSource": "recorded"
+          },
+          {
+            "questionId": "engine:sentence-fill:6:planner-panda",
+            "wordId": "planner-panda",
+            "questionType": "sentence",
+            "skill": "sentence",
+            "correct": true,
+            "answer": "panda",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.284Z",
+            "evidenceId": "13d69cc9-4c06-483b-96de-512e314ce3bc:engine:sentence-fill:6:planner-panda:1",
+            "evidenceSource": "recorded"
+          }
+        ],
+        "correctCount": 8,
+        "wrongCount": 0,
+        "rewardClaimed": true,
+        "learnIndex": 0,
+        "autoPlayedWordIds": [],
+        "autoPlayedQuestionIds": [],
+        "autoPlayedFeedbackIds": [],
+        "retryQueue": [],
+        "retryAddedQuestionIds": [],
+        "retryDeferrals": [],
+        "createdAt": "2026-10-08T13:20:59.276Z",
+        "updatedAt": "2026-10-08T13:20:59.285Z",
+        "reward": {
+          "stars": 1,
+          "coins": 5,
+          "eggGrowth": 0
+        },
+        "completedAt": "2026-10-08T13:20:59.285Z"
+      }
+    ],
+    "dailyStats": {
+      "2026-10-08": {
+        "date": "2026-10-08",
+        "sessionsCompleted": 6,
+        "newWordsLearned": 15,
+        "reviewWordsCompleted": 30,
+        "questionsCompleted": 76,
+        "studyMinutes": 0
+      }
+    },
+    "rewardLedger": {
+      "lessonIds": [
+        "demo-animals:lesson:1",
+        "demo-animals:lesson:2",
+        "demo-animals:lesson:3"
+      ],
+      "reviewKeys": [
+        "2026-10-08:demo-bird|demo-rabbit|planner-desk|planner-duck|planner-elephant|planner-monkey|planner-ruler|planner-tiger",
+        "2026-10-08:planner-book|planner-desk|planner-pen|planner-pencil|planner-ruler",
+        "2026-10-08:demo-bird|demo-cat|demo-dog|demo-fish|demo-rabbit|planner-frog|planner-lion|planner-panda"
+      ],
+      "eggDates": [
+        "2026-10-08"
+      ]
+    },
+    "courses": [
+      {
+        "id": "demo-course",
+        "title": "英语小岛示范课程",
+        "description": "用于体验的数据，后续可以替换为学校教材。",
+        "unitIds": [
+          "planner-school",
+          "demo-animals"
+        ],
+        "active": true,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z"
+      }
+    ],
+    "units": [
+      {
+        "id": "demo-animals",
+        "courseId": "demo-course",
+        "title": "Unit 2 Animals",
+        "order": 1,
+        "theme": "animals",
+        "wordIds": [
+          "demo-cat",
+          "demo-dog",
+          "demo-bird",
+          "demo-fish",
+          "demo-rabbit",
+          "planner-panda",
+          "planner-monkey",
+          "planner-tiger",
+          "planner-elephant",
+          "planner-duck",
+          "planner-bear",
+          "planner-lion",
+          "planner-frog",
+          "planner-horse",
+          "planner-mouse"
+        ],
+        "sentencePatternIds": [
+          "demo-this-is"
+        ],
+        "status": "ready",
+        "learningObjectives": [
+          "听懂常见动物词",
+          "看图认出英文",
+          "理解 This is a ___."
+        ]
+      },
+      {
+        "id": "planner-school",
+        "courseId": "demo-course",
+        "title": "Unit 1 School",
+        "order": 0,
+        "theme": "school",
+        "wordIds": [
+          "planner-pen",
+          "planner-book",
+          "planner-pencil",
+          "planner-ruler",
+          "planner-desk"
+        ],
+        "sentencePatternIds": [],
+        "status": "ready",
+        "learningObjectives": [
+          "听懂学习用品",
+          "练习拼写"
+        ]
+      }
+    ],
+    "words": [
+      {
+        "id": "demo-cat",
+        "english": "cat",
+        "chinese": "猫",
+        "phonetic": "/kæt/",
+        "example": "This is a cat.",
+        "unitId": "demo-animals",
+        "order": 0,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z"
+      },
+      {
+        "id": "demo-dog",
+        "english": "dog",
+        "chinese": "狗",
+        "phonetic": "/dɒɡ/",
+        "example": "This is a dog.",
+        "unitId": "demo-animals",
+        "order": 1,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z"
+      },
+      {
+        "id": "demo-bird",
+        "english": "bird",
+        "chinese": "鸟",
+        "phonetic": "/bɜːrd/",
+        "example": "This is a bird.",
+        "unitId": "demo-animals",
+        "order": 2,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z"
+      },
+      {
+        "id": "demo-fish",
+        "english": "fish",
+        "chinese": "鱼",
+        "phonetic": "/fɪʃ/",
+        "example": "This is a fish.",
+        "unitId": "demo-animals",
+        "order": 3,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z"
+      },
+      {
+        "id": "demo-rabbit",
+        "english": "rabbit",
+        "chinese": "兔子",
+        "phonetic": "/ˈræbɪt/",
+        "example": "This is a rabbit.",
+        "unitId": "demo-animals",
+        "order": 4,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z"
+      },
+      {
+        "id": "planner-panda",
+        "english": "panda",
+        "chinese": "熊猫",
+        "example": "",
+        "unitId": "demo-animals",
+        "order": 5,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z",
+        "wordType": "animal",
+        "exampleChinese": "",
+        "exampleSource": "auto"
+      },
+      {
+        "id": "planner-monkey",
+        "english": "monkey",
+        "chinese": "猴子",
+        "example": "",
+        "unitId": "demo-animals",
+        "order": 6,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z",
+        "wordType": "animal",
+        "exampleChinese": "",
+        "exampleSource": "auto"
+      },
+      {
+        "id": "planner-tiger",
+        "english": "tiger",
+        "chinese": "老虎",
+        "example": "",
+        "unitId": "demo-animals",
+        "order": 7,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z",
+        "wordType": "animal",
+        "exampleChinese": "",
+        "exampleSource": "auto"
+      },
+      {
+        "id": "planner-elephant",
+        "english": "elephant",
+        "chinese": "大象",
+        "example": "",
+        "unitId": "demo-animals",
+        "order": 8,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z",
+        "wordType": "animal",
+        "exampleChinese": "",
+        "exampleSource": "auto"
+      },
+      {
+        "id": "planner-duck",
+        "english": "duck",
+        "chinese": "鸭子",
+        "example": "",
+        "unitId": "demo-animals",
+        "order": 9,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z",
+        "wordType": "animal",
+        "exampleChinese": "",
+        "exampleSource": "auto"
+      },
+      {
+        "id": "planner-bear",
+        "english": "bear",
+        "chinese": "熊",
+        "example": "",
+        "unitId": "demo-animals",
+        "order": 10,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z",
+        "wordType": "animal",
+        "exampleChinese": "",
+        "exampleSource": "auto"
+      },
+      {
+        "id": "planner-lion",
+        "english": "lion",
+        "chinese": "狮子",
+        "example": "",
+        "unitId": "demo-animals",
+        "order": 11,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z",
+        "wordType": "animal",
+        "exampleChinese": "",
+        "exampleSource": "auto"
+      },
+      {
+        "id": "planner-frog",
+        "english": "frog",
+        "chinese": "青蛙",
+        "example": "",
+        "unitId": "demo-animals",
+        "order": 12,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z",
+        "wordType": "animal",
+        "exampleChinese": "",
+        "exampleSource": "auto"
+      },
+      {
+        "id": "planner-horse",
+        "english": "horse",
+        "chinese": "马",
+        "example": "",
+        "unitId": "demo-animals",
+        "order": 13,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z",
+        "wordType": "animal",
+        "exampleChinese": "",
+        "exampleSource": "auto"
+      },
+      {
+        "id": "planner-mouse",
+        "english": "mouse",
+        "chinese": "老鼠",
+        "example": "",
+        "unitId": "demo-animals",
+        "order": 14,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z",
+        "wordType": "animal",
+        "exampleChinese": "",
+        "exampleSource": "auto"
+      },
+      {
+        "id": "planner-pen",
+        "english": "pen",
+        "chinese": "钢笔",
+        "example": "",
+        "unitId": "planner-school",
+        "order": 0,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z",
+        "wordType": "school",
+        "exampleChinese": "",
+        "exampleSource": "auto"
+      },
+      {
+        "id": "planner-book",
+        "english": "book",
+        "chinese": "书",
+        "example": "",
+        "unitId": "planner-school",
+        "order": 1,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z",
+        "wordType": "school",
+        "exampleChinese": "",
+        "exampleSource": "auto"
+      },
+      {
+        "id": "planner-pencil",
+        "english": "pencil",
+        "chinese": "铅笔",
+        "example": "",
+        "unitId": "planner-school",
+        "order": 2,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z",
+        "wordType": "school",
+        "exampleChinese": "",
+        "exampleSource": "auto"
+      },
+      {
+        "id": "planner-ruler",
+        "english": "ruler",
+        "chinese": "尺子",
+        "example": "",
+        "unitId": "planner-school",
+        "order": 3,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z",
+        "wordType": "school",
+        "exampleChinese": "",
+        "exampleSource": "auto"
+      },
+      {
+        "id": "planner-desk",
+        "english": "desk",
+        "chinese": "书桌",
+        "example": "",
+        "unitId": "planner-school",
+        "order": 4,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z",
+        "wordType": "school",
+        "exampleChinese": "",
+        "exampleSource": "auto"
+      }
+    ],
+    "sentencePatterns": [
+      {
+        "id": "demo-this-is",
+        "unitId": "demo-animals",
+        "template": "This is a ___.",
+        "chinese": "这是一只……",
+        "examples": [
+          "This is a cat.",
+          "This is a dog.",
+          "This is a bird.",
+          "This is a fish.",
+          "This is a rabbit."
+        ],
+        "order": 0,
+        "compatibleWordTypes": [
+          "animal"
+        ],
+        "difficulty": 1
+      }
+    ],
+    "wordProgress": {
+      "planner-pen": {
+        "wordId": "planner-pen",
+        "meaning": 3,
+        "listening": 3.65,
+        "spelling": 3.65,
+        "sentence": 3,
+        "overallMastery": 3.325,
+        "mastery": 3.325,
+        "correctCount": 2,
+        "wrongCount": 0,
+        "successfulDays": [
+          "2026-10-08"
+        ],
+        "recentErrors": [],
+        "stage": "recalling",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0,
+              "listening": 0.65,
+              "spelling": 0.65,
+              "sentence": 0
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": []
+          }
+        },
+        "processedEvidenceIds": [
+          "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:listen-word:10:planner-pen:1",
+          "41ca5cad-0704-43dc-ad6c-adf351c3091d:engine:missing-letter:0:planner-pen:1"
+        ],
+        "firstSeenAt": "2026-10-01",
+        "firstLearnedAt": "2026-10-01",
+        "nextReviewAt": "2026-10-11",
+        "lastReviewedAt": "2026-10-08"
+      },
+      "planner-book": {
+        "wordId": "planner-book",
+        "meaning": 3,
+        "listening": 3.65,
+        "spelling": 3.65,
+        "sentence": 3,
+        "overallMastery": 3.325,
+        "mastery": 3.325,
+        "correctCount": 2,
+        "wrongCount": 0,
+        "successfulDays": [
+          "2026-10-08"
+        ],
+        "recentErrors": [],
+        "stage": "recalling",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0,
+              "listening": 0.65,
+              "spelling": 0.65,
+              "sentence": 0
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": []
+          }
+        },
+        "processedEvidenceIds": [
+          "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:missing-letter:11:planner-book:1",
+          "41ca5cad-0704-43dc-ad6c-adf351c3091d:engine:listen-word:1:planner-book:1"
+        ],
+        "firstSeenAt": "2026-10-01",
+        "firstLearnedAt": "2026-10-01",
+        "nextReviewAt": "2026-10-11",
+        "lastReviewedAt": "2026-10-08"
+      },
+      "planner-pencil": {
+        "wordId": "planner-pencil",
+        "meaning": 3.6,
+        "listening": 3.55,
+        "spelling": 3.65,
+        "sentence": 3.35,
+        "overallMastery": 3.545,
+        "mastery": 3.545,
+        "correctCount": 3,
+        "wrongCount": 0,
+        "successfulDays": [
+          "2026-10-08"
+        ],
+        "recentErrors": [],
+        "stage": "producing",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0.6,
+              "listening": 0.55,
+              "spelling": 0.65,
+              "sentence": 0.35
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": []
+          }
+        },
+        "processedEvidenceIds": [
+          "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:sentence-listening:12:planner-pencil:1",
+          "41ca5cad-0704-43dc-ad6c-adf351c3091d:engine:chinese-word:2:planner-pencil:1",
+          "41ca5cad-0704-43dc-ad6c-adf351c3091d:engine:missing-letter:5:planner-pencil:1"
+        ],
+        "firstSeenAt": "2026-10-01",
+        "firstLearnedAt": "2026-10-01",
+        "nextReviewAt": "2026-10-15",
+        "lastReviewedAt": "2026-10-08"
+      },
+      "planner-ruler": {
+        "wordId": "planner-ruler",
+        "meaning": 3,
+        "listening": 3.55,
+        "spelling": 3.65,
+        "sentence": 3.35,
+        "overallMastery": 3.365,
+        "mastery": 3.365,
+        "correctCount": 2,
+        "wrongCount": 0,
+        "successfulDays": [
+          "2026-10-08"
+        ],
+        "recentErrors": [],
+        "stage": "recalling",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0,
+              "listening": 0.55,
+              "spelling": 0.65,
+              "sentence": 0.35
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": []
+          }
+        },
+        "processedEvidenceIds": [
+          "1bfbee49-1617-4d5d-8378-3b8330821549:engine:missing-letter:1:planner-ruler:1",
+          "41ca5cad-0704-43dc-ad6c-adf351c3091d:engine:sentence-listening:3:planner-ruler:1"
+        ],
+        "firstSeenAt": "2026-10-01",
+        "firstLearnedAt": "2026-10-01",
+        "nextReviewAt": "2026-10-11",
+        "lastReviewedAt": "2026-10-08"
+      },
+      "planner-desk": {
+        "wordId": "planner-desk",
+        "meaning": 3,
+        "listening": 3.55,
+        "spelling": 3,
+        "sentence": 4.05,
+        "overallMastery": 3.375,
+        "mastery": 3.375,
+        "correctCount": 2,
+        "wrongCount": 0,
+        "successfulDays": [
+          "2026-10-08"
+        ],
+        "recentErrors": [],
+        "stage": "recalling",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0,
+              "listening": 0.55,
+              "spelling": 0,
+              "sentence": 1.05
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": []
+          }
+        },
+        "processedEvidenceIds": [
+          "1bfbee49-1617-4d5d-8378-3b8330821549:engine:sentence-listening:2:planner-desk:1",
+          "41ca5cad-0704-43dc-ad6c-adf351c3091d:engine:sentence-order:4:planner-desk:1"
+        ],
+        "firstSeenAt": "2026-10-01",
+        "firstLearnedAt": "2026-10-01",
+        "nextReviewAt": "2026-10-11",
+        "lastReviewedAt": "2026-10-08"
+      },
+      "demo-cat": {
+        "wordId": "demo-cat",
+        "meaning": 0.9,
+        "listening": 1.2,
+        "spelling": 0.65,
+        "sentence": 0.65,
+        "overallMastery": 0.89,
+        "mastery": 0.89,
+        "correctCount": 6,
+        "wrongCount": 0,
+        "successfulDays": [
+          "2026-10-08"
+        ],
+        "recentErrors": [],
+        "stage": "recognizing",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0.9,
+              "listening": 1.2,
+              "spelling": 0.65,
+              "sentence": 0.65
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": []
+          }
+        },
+        "processedEvidenceIds": [
+          "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:image-word:0:demo-cat:1",
+          "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:listen-image:1:demo-cat:1",
+          "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:sentence-fill:13:demo-cat:1",
+          "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:image-word:11:demo-cat:1",
+          "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:missing-letter:15:demo-cat:1",
+          "13d69cc9-4c06-483b-96de-512e314ce3bc:engine:listen-word:4:demo-cat:1"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08"
+      },
+      "demo-dog": {
+        "wordId": "demo-dog",
+        "meaning": 0.9,
+        "listening": 1.1,
+        "spelling": 0.65,
+        "sentence": 0.65,
+        "overallMastery": 0.86,
+        "mastery": 0.86,
+        "correctCount": 6,
+        "wrongCount": 0,
+        "successfulDays": [
+          "2026-10-08"
+        ],
+        "recentErrors": [],
+        "stage": "recognizing",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0.9,
+              "listening": 1.1,
+              "spelling": 0.65,
+              "sentence": 0.65
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": []
+          }
+        },
+        "processedEvidenceIds": [
+          "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:image-word:2:demo-dog:1",
+          "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:listen-image:3:demo-dog:1",
+          "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:missing-letter:14:demo-dog:1",
+          "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:sentence-fill:16:demo-dog:1",
+          "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:listen-image:12:demo-dog:1",
+          "13d69cc9-4c06-483b-96de-512e314ce3bc:engine:image-word:5:demo-dog:1"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08"
+      },
+      "demo-bird": {
+        "wordId": "demo-bird",
+        "meaning": 0.9,
+        "listening": 1.1,
+        "spelling": 0,
+        "sentence": 0.65,
+        "overallMastery": 0.73,
+        "mastery": 0.73,
+        "correctCount": 5,
+        "wrongCount": 0,
+        "successfulDays": [
+          "2026-10-08"
+        ],
+        "recentErrors": [],
+        "stage": "recognizing",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0.9,
+              "listening": 1.1,
+              "spelling": 0,
+              "sentence": 0.65
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": []
+          }
+        },
+        "processedEvidenceIds": [
+          "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:image-word:4:demo-bird:1",
+          "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:listen-image:5:demo-bird:1",
+          "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:sentence-fill:15:demo-bird:1",
+          "1bfbee49-1617-4d5d-8378-3b8330821549:engine:image-word:7:demo-bird:1",
+          "13d69cc9-4c06-483b-96de-512e314ce3bc:engine:listen-image:7:demo-bird:1"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08"
+      },
+      "demo-fish": {
+        "wordId": "demo-fish",
+        "meaning": 0.9,
+        "listening": 0.55,
+        "spelling": 0.65,
+        "sentence": 0,
+        "overallMastery": 0.565,
+        "mastery": 0.565,
+        "correctCount": 4,
+        "wrongCount": 0,
+        "successfulDays": [
+          "2026-10-08"
+        ],
+        "recentErrors": [],
+        "stage": "recognizing",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0.9,
+              "listening": 0.55,
+              "spelling": 0.65,
+              "sentence": 0
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": []
+          }
+        },
+        "processedEvidenceIds": [
+          "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:image-word:6:demo-fish:1",
+          "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:listen-image:7:demo-fish:1",
+          "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:missing-letter:16:demo-fish:1",
+          "13d69cc9-4c06-483b-96de-512e314ce3bc:engine:image-word:3:demo-fish:1"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08"
+      },
+      "demo-rabbit": {
+        "wordId": "demo-rabbit",
+        "meaning": 0.45,
+        "listening": 1.5,
+        "spelling": 0.65,
+        "sentence": 1.35,
+        "overallMastery": 0.985,
+        "mastery": 0.985,
+        "correctCount": 10,
+        "wrongCount": 2,
+        "successfulDays": [],
+        "recentErrors": [
+          {
+            "evidenceId": "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:listen-image:9:demo-rabbit:1",
+            "questionId": "engine:listen-image:9:demo-rabbit",
+            "skill": "listening",
+            "date": "2026-10-08",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.130Z"
+          },
+          {
+            "evidenceId": "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:listen-image:9:demo-rabbit:2",
+            "questionId": "engine:listen-image:9:demo-rabbit",
+            "skill": "listening",
+            "date": "2026-10-08",
+            "attemptNumber": 2,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T13:20:59.131Z"
+          }
+        ],
+        "stage": "recognizing",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0.45,
+              "listening": 1.5,
+              "spelling": 0.65,
+              "sentence": 1.35
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0.55,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": [
+              "listening"
+            ]
+          }
+        },
+        "processedEvidenceIds": [
+          "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:image-word:8:demo-rabbit:1",
+          "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:listen-image:9:demo-rabbit:1",
+          "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:listen-image:9:demo-rabbit:2",
+          "ca0b1d4b-d6c4-45df-8d03-2a3c57da4e7d:engine:sentence-fill:17:demo-rabbit:1",
+          "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:sentence-listening:10:demo-rabbit:1",
+          "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:listen-word:13:demo-rabbit:1",
+          "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:listen-image:14:demo-rabbit:1",
+          "1bfbee49-1617-4d5d-8378-3b8330821549:engine:listen-word:0:demo-rabbit:1",
+          "39adae26-8133-41d4-8237-28f0b95cba09:engine:sentence-listening:10:demo-rabbit:1",
+          "39adae26-8133-41d4-8237-28f0b95cba09:engine:listen-word:17:demo-rabbit:1",
+          "39adae26-8133-41d4-8237-28f0b95cba09:engine:missing-letter:13:demo-rabbit:1",
+          "13d69cc9-4c06-483b-96de-512e314ce3bc:engine:listen-image:0:demo-rabbit:1"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08",
+        "lastWrongAt": "2026-10-08"
+      },
+      "planner-panda": {
+        "wordId": "planner-panda",
+        "meaning": 0.6,
+        "listening": 0.65,
+        "spelling": 0.65,
+        "sentence": 0.65,
+        "overallMastery": 0.635,
+        "mastery": 0.635,
+        "correctCount": 4,
+        "wrongCount": 0,
+        "successfulDays": [
+          "2026-10-08"
+        ],
+        "recentErrors": [],
+        "stage": "recognizing",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0.6,
+              "listening": 0.65,
+              "spelling": 0.65,
+              "sentence": 0.65
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": []
+          }
+        },
+        "processedEvidenceIds": [
+          "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:chinese-word:0:planner-panda:1",
+          "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:listen-word:1:planner-panda:1",
+          "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:missing-letter:17:planner-panda:1",
+          "13d69cc9-4c06-483b-96de-512e314ce3bc:engine:sentence-fill:6:planner-panda:1"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08"
+      },
+      "planner-monkey": {
+        "wordId": "planner-monkey",
+        "meaning": 1.2,
+        "listening": 0.65,
+        "spelling": 0,
+        "sentence": 0,
+        "overallMastery": 0.555,
+        "mastery": 0.555,
+        "correctCount": 3,
+        "wrongCount": 0,
+        "successfulDays": [
+          "2026-10-08"
+        ],
+        "recentErrors": [],
+        "stage": "recognizing",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 1.2,
+              "listening": 0.65,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": []
+          }
+        },
+        "processedEvidenceIds": [
+          "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:chinese-word:2:planner-monkey:1",
+          "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:listen-word:3:planner-monkey:1",
+          "1bfbee49-1617-4d5d-8378-3b8330821549:engine:chinese-word:3:planner-monkey:1"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08"
+      },
+      "planner-tiger": {
+        "wordId": "planner-tiger",
+        "meaning": 0.6,
+        "listening": 1.2,
+        "spelling": 0.65,
+        "sentence": 1,
+        "overallMastery": 0.87,
+        "mastery": 0.87,
+        "correctCount": 5,
+        "wrongCount": 0,
+        "successfulDays": [
+          "2026-10-08"
+        ],
+        "recentErrors": [],
+        "stage": "recognizing",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0.6,
+              "listening": 1.2,
+              "spelling": 0.65,
+              "sentence": 1
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": []
+          }
+        },
+        "processedEvidenceIds": [
+          "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:chinese-word:4:planner-tiger:1",
+          "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:listen-word:5:planner-tiger:1",
+          "1bfbee49-1617-4d5d-8378-3b8330821549:engine:sentence-fill:4:planner-tiger:1",
+          "39adae26-8133-41d4-8237-28f0b95cba09:engine:sentence-listening:12:planner-tiger:1",
+          "39adae26-8133-41d4-8237-28f0b95cba09:engine:missing-letter:14:planner-tiger:1"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08"
+      },
+      "planner-elephant": {
+        "wordId": "planner-elephant",
+        "meaning": 0.6,
+        "listening": 0.65,
+        "spelling": 0.65,
+        "sentence": 0.84,
+        "overallMastery": 0.673,
+        "mastery": 0.673,
+        "correctCount": 5,
+        "wrongCount": 0,
+        "successfulDays": [
+          "2026-10-08"
+        ],
+        "recentErrors": [],
+        "stage": "recognizing",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0.6,
+              "listening": 0.65,
+              "spelling": 0.65,
+              "sentence": 0.84
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": []
+          }
+        },
+        "processedEvidenceIds": [
+          "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:chinese-word:6:planner-elephant:1",
+          "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:listen-word:7:planner-elephant:1",
+          "1bfbee49-1617-4d5d-8378-3b8330821549:engine:sentence-order:5:planner-elephant:1",
+          "39adae26-8133-41d4-8237-28f0b95cba09:engine:sentence-order:15:planner-elephant:1",
+          "39adae26-8133-41d4-8237-28f0b95cba09:engine:missing-letter:11:planner-elephant:1"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08"
+      },
+      "planner-duck": {
+        "wordId": "planner-duck",
+        "meaning": 0.6,
+        "listening": 1.2,
+        "spelling": 0,
+        "sentence": 0.35,
+        "overallMastery": 0.61,
+        "mastery": 0.61,
+        "correctCount": 3,
+        "wrongCount": 0,
+        "successfulDays": [
+          "2026-10-08"
+        ],
+        "recentErrors": [],
+        "stage": "recognizing",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0.6,
+              "listening": 1.2,
+              "spelling": 0,
+              "sentence": 0.35
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": []
+          }
+        },
+        "processedEvidenceIds": [
+          "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:chinese-word:8:planner-duck:1",
+          "5ce6f05e-732b-4371-9ea0-cead5921d0e1:engine:listen-word:9:planner-duck:1",
+          "1bfbee49-1617-4d5d-8378-3b8330821549:engine:sentence-listening:6:planner-duck:1"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08"
+      },
+      "planner-bear": {
+        "wordId": "planner-bear",
+        "meaning": 0.6,
+        "listening": 0.65,
+        "spelling": 0,
+        "sentence": 0.65,
+        "overallMastery": 0.505,
+        "mastery": 0.505,
+        "correctCount": 3,
+        "wrongCount": 0,
+        "successfulDays": [
+          "2026-10-08"
+        ],
+        "recentErrors": [],
+        "stage": "recognizing",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0.6,
+              "listening": 0.65,
+              "spelling": 0,
+              "sentence": 0.65
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": []
+          }
+        },
+        "processedEvidenceIds": [
+          "39adae26-8133-41d4-8237-28f0b95cba09:engine:chinese-word:0:planner-bear:1",
+          "39adae26-8133-41d4-8237-28f0b95cba09:engine:listen-word:1:planner-bear:1",
+          "39adae26-8133-41d4-8237-28f0b95cba09:engine:sentence-fill:16:planner-bear:1"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08"
+      },
+      "planner-lion": {
+        "wordId": "planner-lion",
+        "meaning": 0.6,
+        "listening": 1.2,
+        "spelling": 0,
+        "sentence": 0.35,
+        "overallMastery": 0.61,
+        "mastery": 0.61,
+        "correctCount": 3,
+        "wrongCount": 0,
+        "successfulDays": [
+          "2026-10-08"
+        ],
+        "recentErrors": [],
+        "stage": "recognizing",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0.6,
+              "listening": 1.2,
+              "spelling": 0,
+              "sentence": 0.35
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": []
+          }
+        },
+        "processedEvidenceIds": [
+          "39adae26-8133-41d4-8237-28f0b95cba09:engine:chinese-word:2:planner-lion:1",
+          "39adae26-8133-41d4-8237-28f0b95cba09:engine:listen-word:3:planner-lion:1",
+          "13d69cc9-4c06-483b-96de-512e314ce3bc:engine:sentence-listening:1:planner-lion:1"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08"
+      },
+      "planner-frog": {
+        "wordId": "planner-frog",
+        "meaning": 1.2,
+        "listening": 0.65,
+        "spelling": 0,
+        "sentence": 0,
+        "overallMastery": 0.555,
+        "mastery": 0.555,
+        "correctCount": 3,
+        "wrongCount": 0,
+        "successfulDays": [
+          "2026-10-08"
+        ],
+        "recentErrors": [],
+        "stage": "recognizing",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 1.2,
+              "listening": 0.65,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": []
+          }
+        },
+        "processedEvidenceIds": [
+          "39adae26-8133-41d4-8237-28f0b95cba09:engine:chinese-word:4:planner-frog:1",
+          "39adae26-8133-41d4-8237-28f0b95cba09:engine:listen-word:5:planner-frog:1",
+          "13d69cc9-4c06-483b-96de-512e314ce3bc:engine:chinese-word:2:planner-frog:1"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08"
+      },
+      "planner-horse": {
+        "wordId": "planner-horse",
+        "meaning": 0.6,
+        "listening": 0.65,
+        "spelling": 0,
+        "sentence": 0,
+        "overallMastery": 0.375,
+        "mastery": 0.375,
+        "correctCount": 2,
+        "wrongCount": 0,
+        "successfulDays": [
+          "2026-10-08"
+        ],
+        "recentErrors": [],
+        "stage": "recognizing",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0.6,
+              "listening": 0.65,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": []
+          }
+        },
+        "processedEvidenceIds": [
+          "39adae26-8133-41d4-8237-28f0b95cba09:engine:chinese-word:6:planner-horse:1",
+          "39adae26-8133-41d4-8237-28f0b95cba09:engine:listen-word:7:planner-horse:1"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08"
+      },
+      "planner-mouse": {
+        "wordId": "planner-mouse",
+        "meaning": 0.6,
+        "listening": 0.65,
+        "spelling": 0,
+        "sentence": 0,
+        "overallMastery": 0.375,
+        "mastery": 0.375,
+        "correctCount": 2,
+        "wrongCount": 0,
+        "successfulDays": [
+          "2026-10-08"
+        ],
+        "recentErrors": [],
+        "stage": "recognizing",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0.6,
+              "listening": 0.65,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": []
+          }
+        },
+        "processedEvidenceIds": [
+          "39adae26-8133-41d4-8237-28f0b95cba09:engine:chinese-word:8:planner-mouse:1",
+          "39adae26-8133-41d4-8237-28f0b95cba09:engine:listen-word:9:planner-mouse:1"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08"
+      }
+    },
+    "userProgress": {
+      "coins": 75,
+      "stars": 12,
+      "completedDays": [
+        "2026-10-08"
+      ],
+      "completedLessonIds": [
+        "planner-school:lesson:1",
+        "demo-animals:lesson:1",
+        "demo-animals:lesson:2",
+        "demo-animals:lesson:3"
+      ],
+      "completedUnitIds": [
+        "planner-school",
+        "demo-animals"
+      ],
+      "activeCourseId": "demo-course",
+      "activeUnitId": "demo-animals"
+    },
+    "petState": {
+      "egg": {
+        "progress": 1,
+        "target": 7,
+        "status": "growing"
+      },
+      "unlockedPetIds": []
+    },
+    "settings": {
+      "showPhonetic": false,
+      "soundEnabled": true,
+      "ttsRate": 0.85,
+      "difficultyProfile": "beginner-primary"
+    }
+  }
+}

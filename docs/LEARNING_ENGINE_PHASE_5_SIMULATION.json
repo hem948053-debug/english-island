@@ -1,0 +1,1552 @@
+{
+  "date": "2026-10-08",
+  "steps": [
+    {
+      "event": "听音选图开始",
+      "questionNumber": 1,
+      "word": "rabbit",
+      "exercise": "listen-image",
+      "feedback": "none",
+      "queue": [],
+      "rabbitProgress": {
+        "wordId": "demo-rabbit",
+        "meaning": 0,
+        "listening": 0,
+        "spelling": 0,
+        "sentence": 0,
+        "overallMastery": 0,
+        "mastery": 0,
+        "correctCount": 0,
+        "wrongCount": 0,
+        "successfulDays": [],
+        "recentErrors": [],
+        "stage": "introduced",
+        "dailySkillEvidence": {},
+        "processedEvidenceIds": [],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09"
+      }
+    },
+    {
+      "event": "首次错误：提示，不揭示答案",
+      "questionNumber": 1,
+      "word": "rabbit",
+      "exercise": "listen-image",
+      "feedback": "retry",
+      "queue": [],
+      "rabbitProgress": {
+        "wordId": "demo-rabbit",
+        "meaning": 0,
+        "listening": 0,
+        "spelling": 0,
+        "sentence": 0,
+        "overallMastery": 0,
+        "mastery": 0,
+        "correctCount": 0,
+        "wrongCount": 1,
+        "successfulDays": [],
+        "recentErrors": [
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:1",
+            "questionId": "engine:listen-image:0:demo-rabbit",
+            "skill": "listening",
+            "date": "2026-10-08",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.983Z"
+          }
+        ],
+        "stage": "introduced",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0.2,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": [
+              "listening"
+            ]
+          }
+        },
+        "processedEvidenceIds": [
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:1"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08",
+        "lastWrongAt": "2026-10-08"
+      }
+    },
+    {
+      "event": "第二次错误：教学反馈，安排第1次强化",
+      "questionNumber": 1,
+      "word": "rabbit",
+      "exercise": "listen-image",
+      "feedback": "reveal",
+      "queue": [
+        {
+          "generation": 1,
+          "exercise": "image-word",
+          "questionNumber": 4,
+          "outcome": "pending"
+        }
+      ],
+      "rabbitProgress": {
+        "wordId": "demo-rabbit",
+        "meaning": 0,
+        "listening": 0,
+        "spelling": 0,
+        "sentence": 0,
+        "overallMastery": 0,
+        "mastery": 0,
+        "correctCount": 0,
+        "wrongCount": 2,
+        "successfulDays": [],
+        "recentErrors": [
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:1",
+            "questionId": "engine:listen-image:0:demo-rabbit",
+            "skill": "listening",
+            "date": "2026-10-08",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.983Z"
+          },
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:2",
+            "questionId": "engine:listen-image:0:demo-rabbit",
+            "skill": "listening",
+            "date": "2026-10-08",
+            "attemptNumber": 2,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.984Z"
+          }
+        ],
+        "stage": "introduced",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0.55,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": [
+              "listening"
+            ]
+          }
+        },
+        "processedEvidenceIds": [
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:1",
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:2"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08",
+        "lastWrongAt": "2026-10-08"
+      }
+    },
+    {
+      "event": "完成间隔题1：cat",
+      "questionNumber": 3,
+      "word": "dog",
+      "exercise": "listen-word",
+      "feedback": "none",
+      "queue": [
+        {
+          "generation": 1,
+          "exercise": "image-word",
+          "questionNumber": 4,
+          "outcome": "pending"
+        }
+      ],
+      "rabbitProgress": {
+        "wordId": "demo-rabbit",
+        "meaning": 0,
+        "listening": 0,
+        "spelling": 0,
+        "sentence": 0,
+        "overallMastery": 0,
+        "mastery": 0,
+        "correctCount": 0,
+        "wrongCount": 2,
+        "successfulDays": [],
+        "recentErrors": [
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:1",
+            "questionId": "engine:listen-image:0:demo-rabbit",
+            "skill": "listening",
+            "date": "2026-10-08",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.983Z"
+          },
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:2",
+            "questionId": "engine:listen-image:0:demo-rabbit",
+            "skill": "listening",
+            "date": "2026-10-08",
+            "attemptNumber": 2,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.984Z"
+          }
+        ],
+        "stage": "introduced",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0.55,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": [
+              "listening"
+            ]
+          }
+        },
+        "processedEvidenceIds": [
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:1",
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:2"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08",
+        "lastWrongAt": "2026-10-08"
+      }
+    },
+    {
+      "event": "完成间隔题2：dog；rabbit以看图选词重新出现",
+      "questionNumber": 4,
+      "word": "rabbit",
+      "exercise": "image-word",
+      "feedback": "none",
+      "queue": [
+        {
+          "generation": 1,
+          "exercise": "image-word",
+          "questionNumber": 4,
+          "outcome": "pending"
+        }
+      ],
+      "rabbitProgress": {
+        "wordId": "demo-rabbit",
+        "meaning": 0,
+        "listening": 0,
+        "spelling": 0,
+        "sentence": 0,
+        "overallMastery": 0,
+        "mastery": 0,
+        "correctCount": 0,
+        "wrongCount": 2,
+        "successfulDays": [],
+        "recentErrors": [
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:1",
+            "questionId": "engine:listen-image:0:demo-rabbit",
+            "skill": "listening",
+            "date": "2026-10-08",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.983Z"
+          },
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:2",
+            "questionId": "engine:listen-image:0:demo-rabbit",
+            "skill": "listening",
+            "date": "2026-10-08",
+            "attemptNumber": 2,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.984Z"
+          }
+        ],
+        "stage": "introduced",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0.55,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": [
+              "listening"
+            ]
+          }
+        },
+        "processedEvidenceIds": [
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:1",
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:2"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08",
+        "lastWrongAt": "2026-10-08"
+      }
+    },
+    {
+      "event": "强化题首次错误：仍可重选",
+      "questionNumber": 4,
+      "word": "rabbit",
+      "exercise": "image-word",
+      "feedback": "retry",
+      "queue": [
+        {
+          "generation": 1,
+          "exercise": "image-word",
+          "questionNumber": 4,
+          "outcome": "pending"
+        }
+      ],
+      "rabbitProgress": {
+        "wordId": "demo-rabbit",
+        "meaning": 0,
+        "listening": 0,
+        "spelling": 0,
+        "sentence": 0,
+        "overallMastery": 0,
+        "mastery": 0,
+        "correctCount": 0,
+        "wrongCount": 3,
+        "successfulDays": [],
+        "recentErrors": [
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:1",
+            "questionId": "engine:listen-image:0:demo-rabbit",
+            "skill": "listening",
+            "date": "2026-10-08",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.983Z"
+          },
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:2",
+            "questionId": "engine:listen-image:0:demo-rabbit",
+            "skill": "listening",
+            "date": "2026-10-08",
+            "attemptNumber": 2,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.984Z"
+          },
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:1",
+            "questionId": "retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit",
+            "skill": "meaning",
+            "date": "2026-10-08",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.986Z"
+          }
+        ],
+        "stage": "introduced",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "loss": {
+              "meaning": 0.2,
+              "listening": 0.55,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": [
+              "listening",
+              "meaning"
+            ]
+          }
+        },
+        "processedEvidenceIds": [
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:1",
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:2",
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:1"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08",
+        "lastWrongAt": "2026-10-08"
+      }
+    },
+    {
+      "event": "强化题再次错误：安排第2次强化",
+      "questionNumber": 4,
+      "word": "rabbit",
+      "exercise": "image-word",
+      "feedback": "reveal",
+      "queue": [
+        {
+          "generation": 1,
+          "exercise": "image-word",
+          "questionNumber": 4,
+          "outcome": "wrong"
+        },
+        {
+          "generation": 2,
+          "exercise": "chinese-word",
+          "questionNumber": 7,
+          "outcome": "pending"
+        }
+      ],
+      "rabbitProgress": {
+        "wordId": "demo-rabbit",
+        "meaning": 0,
+        "listening": 0,
+        "spelling": 0,
+        "sentence": 0,
+        "overallMastery": 0,
+        "mastery": 0,
+        "correctCount": 0,
+        "wrongCount": 4,
+        "successfulDays": [],
+        "recentErrors": [
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:1",
+            "questionId": "engine:listen-image:0:demo-rabbit",
+            "skill": "listening",
+            "date": "2026-10-08",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.983Z"
+          },
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:2",
+            "questionId": "engine:listen-image:0:demo-rabbit",
+            "skill": "listening",
+            "date": "2026-10-08",
+            "attemptNumber": 2,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.984Z"
+          },
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:1",
+            "questionId": "retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit",
+            "skill": "meaning",
+            "date": "2026-10-08",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.986Z"
+          },
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:2",
+            "questionId": "retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit",
+            "skill": "meaning",
+            "date": "2026-10-08",
+            "attemptNumber": 2,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.986Z"
+          }
+        ],
+        "stage": "introduced",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "loss": {
+              "meaning": 0.55,
+              "listening": 0.55,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": [
+              "listening",
+              "meaning"
+            ]
+          }
+        },
+        "processedEvidenceIds": [
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:1",
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:2",
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:1",
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:2"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08",
+        "lastWrongAt": "2026-10-08"
+      }
+    },
+    {
+      "event": "完成间隔题1：bird",
+      "questionNumber": 6,
+      "word": "fish",
+      "exercise": "listen-image",
+      "feedback": "none",
+      "queue": [
+        {
+          "generation": 1,
+          "exercise": "image-word",
+          "questionNumber": 4,
+          "outcome": "wrong"
+        },
+        {
+          "generation": 2,
+          "exercise": "chinese-word",
+          "questionNumber": 7,
+          "outcome": "pending"
+        }
+      ],
+      "rabbitProgress": {
+        "wordId": "demo-rabbit",
+        "meaning": 0,
+        "listening": 0,
+        "spelling": 0,
+        "sentence": 0,
+        "overallMastery": 0,
+        "mastery": 0,
+        "correctCount": 0,
+        "wrongCount": 4,
+        "successfulDays": [],
+        "recentErrors": [
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:1",
+            "questionId": "engine:listen-image:0:demo-rabbit",
+            "skill": "listening",
+            "date": "2026-10-08",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.983Z"
+          },
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:2",
+            "questionId": "engine:listen-image:0:demo-rabbit",
+            "skill": "listening",
+            "date": "2026-10-08",
+            "attemptNumber": 2,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.984Z"
+          },
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:1",
+            "questionId": "retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit",
+            "skill": "meaning",
+            "date": "2026-10-08",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.986Z"
+          },
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:2",
+            "questionId": "retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit",
+            "skill": "meaning",
+            "date": "2026-10-08",
+            "attemptNumber": 2,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.986Z"
+          }
+        ],
+        "stage": "introduced",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "loss": {
+              "meaning": 0.55,
+              "listening": 0.55,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": [
+              "listening",
+              "meaning"
+            ]
+          }
+        },
+        "processedEvidenceIds": [
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:1",
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:2",
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:1",
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:2"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08",
+        "lastWrongAt": "2026-10-08"
+      }
+    },
+    {
+      "event": "完成间隔题2：fish；rabbit以中文回忆重新出现",
+      "questionNumber": 7,
+      "word": "rabbit",
+      "exercise": "chinese-word",
+      "feedback": "none",
+      "queue": [
+        {
+          "generation": 1,
+          "exercise": "image-word",
+          "questionNumber": 4,
+          "outcome": "wrong"
+        },
+        {
+          "generation": 2,
+          "exercise": "chinese-word",
+          "questionNumber": 7,
+          "outcome": "pending"
+        }
+      ],
+      "rabbitProgress": {
+        "wordId": "demo-rabbit",
+        "meaning": 0,
+        "listening": 0,
+        "spelling": 0,
+        "sentence": 0,
+        "overallMastery": 0,
+        "mastery": 0,
+        "correctCount": 0,
+        "wrongCount": 4,
+        "successfulDays": [],
+        "recentErrors": [
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:1",
+            "questionId": "engine:listen-image:0:demo-rabbit",
+            "skill": "listening",
+            "date": "2026-10-08",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.983Z"
+          },
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:2",
+            "questionId": "engine:listen-image:0:demo-rabbit",
+            "skill": "listening",
+            "date": "2026-10-08",
+            "attemptNumber": 2,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.984Z"
+          },
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:1",
+            "questionId": "retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit",
+            "skill": "meaning",
+            "date": "2026-10-08",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.986Z"
+          },
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:2",
+            "questionId": "retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit",
+            "skill": "meaning",
+            "date": "2026-10-08",
+            "attemptNumber": 2,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.986Z"
+          }
+        ],
+        "stage": "introduced",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "loss": {
+              "meaning": 0.55,
+              "listening": 0.55,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": [
+              "listening",
+              "meaning"
+            ]
+          }
+        },
+        "processedEvidenceIds": [
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:1",
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:2",
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:1",
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:2"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08",
+        "lastWrongAt": "2026-10-08"
+      }
+    },
+    {
+      "event": "中文回忆正确：第二次强化完成，保留次日复习",
+      "questionNumber": 7,
+      "word": "rabbit",
+      "exercise": "chinese-word",
+      "feedback": "correct",
+      "queue": [
+        {
+          "generation": 1,
+          "exercise": "image-word",
+          "questionNumber": 4,
+          "outcome": "wrong"
+        },
+        {
+          "generation": 2,
+          "exercise": "chinese-word",
+          "questionNumber": 7,
+          "outcome": "correct"
+        }
+      ],
+      "rabbitProgress": {
+        "wordId": "demo-rabbit",
+        "meaning": 0.6,
+        "listening": 0,
+        "spelling": 0,
+        "sentence": 0,
+        "overallMastery": 0.18,
+        "mastery": 0.18,
+        "correctCount": 1,
+        "wrongCount": 4,
+        "successfulDays": [],
+        "recentErrors": [
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:1",
+            "questionId": "engine:listen-image:0:demo-rabbit",
+            "skill": "listening",
+            "date": "2026-10-08",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.983Z"
+          },
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:2",
+            "questionId": "engine:listen-image:0:demo-rabbit",
+            "skill": "listening",
+            "date": "2026-10-08",
+            "attemptNumber": 2,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.984Z"
+          },
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:1",
+            "questionId": "retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit",
+            "skill": "meaning",
+            "date": "2026-10-08",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.986Z"
+          },
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:2",
+            "questionId": "retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit",
+            "skill": "meaning",
+            "date": "2026-10-08",
+            "attemptNumber": 2,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.986Z"
+          }
+        ],
+        "stage": "recognizing",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0.6,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "loss": {
+              "meaning": 0.55,
+              "listening": 0.55,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": [
+              "listening",
+              "meaning"
+            ]
+          }
+        },
+        "processedEvidenceIds": [
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:1",
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:2",
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:1",
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:2",
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:2:demo-rabbit:1"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08",
+        "lastWrongAt": "2026-10-08"
+      }
+    }
+  ],
+  "finalData": {
+    "schemaVersion": 3,
+    "sessionHistory": [],
+    "dailyStats": {},
+    "rewardLedger": {
+      "lessonIds": [],
+      "reviewKeys": [],
+      "eggDates": []
+    },
+    "courses": [
+      {
+        "id": "demo-course",
+        "title": "英语小岛示范课程",
+        "description": "用于体验的数据，后续可以替换为学校教材。",
+        "unitIds": [
+          "demo-animals"
+        ],
+        "active": true,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z"
+      }
+    ],
+    "units": [
+      {
+        "id": "demo-animals",
+        "courseId": "demo-course",
+        "title": "Unit 1 Animals",
+        "order": 0,
+        "theme": "animals",
+        "wordIds": [
+          "demo-cat",
+          "demo-dog",
+          "demo-bird",
+          "demo-fish",
+          "demo-rabbit"
+        ],
+        "sentencePatternIds": [
+          "demo-this-is"
+        ],
+        "status": "ready",
+        "learningObjectives": [
+          "听懂常见动物词",
+          "看图认出英文",
+          "理解 This is a ___."
+        ]
+      }
+    ],
+    "words": [
+      {
+        "id": "demo-cat",
+        "english": "cat",
+        "chinese": "猫",
+        "phonetic": "/kæt/",
+        "example": "This is a cat.",
+        "unitId": "demo-animals",
+        "order": 0,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z"
+      },
+      {
+        "id": "demo-dog",
+        "english": "dog",
+        "chinese": "狗",
+        "phonetic": "/dɒɡ/",
+        "example": "This is a dog.",
+        "unitId": "demo-animals",
+        "order": 1,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z"
+      },
+      {
+        "id": "demo-bird",
+        "english": "bird",
+        "chinese": "鸟",
+        "phonetic": "/bɜːrd/",
+        "example": "This is a bird.",
+        "unitId": "demo-animals",
+        "order": 2,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z"
+      },
+      {
+        "id": "demo-fish",
+        "english": "fish",
+        "chinese": "鱼",
+        "phonetic": "/fɪʃ/",
+        "example": "This is a fish.",
+        "unitId": "demo-animals",
+        "order": 3,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z"
+      },
+      {
+        "id": "demo-rabbit",
+        "english": "rabbit",
+        "chinese": "兔子",
+        "phonetic": "/ˈræbɪt/",
+        "example": "This is a rabbit.",
+        "unitId": "demo-animals",
+        "order": 4,
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-01T00:00:00.000Z"
+      }
+    ],
+    "sentencePatterns": [
+      {
+        "id": "demo-this-is",
+        "unitId": "demo-animals",
+        "template": "This is a ___.",
+        "chinese": "这是一只……",
+        "examples": [
+          "This is a cat.",
+          "This is a dog.",
+          "This is a bird.",
+          "This is a fish.",
+          "This is a rabbit."
+        ],
+        "order": 0,
+        "compatibleWordTypes": [
+          "animal"
+        ],
+        "difficulty": 1
+      }
+    ],
+    "wordProgress": {
+      "demo-cat": {
+        "wordId": "demo-cat",
+        "meaning": 0.45,
+        "listening": 0,
+        "spelling": 0,
+        "sentence": 0,
+        "overallMastery": 0.135,
+        "mastery": 0.135,
+        "correctCount": 1,
+        "wrongCount": 0,
+        "successfulDays": [
+          "2026-10-08"
+        ],
+        "recentErrors": [],
+        "stage": "recognizing",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0.45,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": []
+          }
+        },
+        "processedEvidenceIds": [
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:image-word:1:demo-cat:1"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08"
+      },
+      "demo-dog": {
+        "wordId": "demo-dog",
+        "meaning": 0,
+        "listening": 0.65,
+        "spelling": 0,
+        "sentence": 0,
+        "overallMastery": 0.195,
+        "mastery": 0.195,
+        "correctCount": 1,
+        "wrongCount": 0,
+        "successfulDays": [
+          "2026-10-08"
+        ],
+        "recentErrors": [],
+        "stage": "recognizing",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0,
+              "listening": 0.65,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": []
+          }
+        },
+        "processedEvidenceIds": [
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-word:2:demo-dog:1"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08"
+      },
+      "demo-bird": {
+        "wordId": "demo-bird",
+        "meaning": 0.45,
+        "listening": 0,
+        "spelling": 0,
+        "sentence": 0,
+        "overallMastery": 0.135,
+        "mastery": 0.135,
+        "correctCount": 1,
+        "wrongCount": 0,
+        "successfulDays": [
+          "2026-10-08"
+        ],
+        "recentErrors": [],
+        "stage": "recognizing",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0.45,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": []
+          }
+        },
+        "processedEvidenceIds": [
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:image-word:3:demo-bird:1"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08"
+      },
+      "demo-fish": {
+        "wordId": "demo-fish",
+        "meaning": 0,
+        "listening": 0.55,
+        "spelling": 0,
+        "sentence": 0,
+        "overallMastery": 0.165,
+        "mastery": 0.165,
+        "correctCount": 1,
+        "wrongCount": 0,
+        "successfulDays": [
+          "2026-10-08"
+        ],
+        "recentErrors": [],
+        "stage": "recognizing",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0,
+              "listening": 0.55,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "loss": {
+              "meaning": 0,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": []
+          }
+        },
+        "processedEvidenceIds": [
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:4:demo-fish:1"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08"
+      },
+      "demo-rabbit": {
+        "wordId": "demo-rabbit",
+        "meaning": 0.6,
+        "listening": 0,
+        "spelling": 0,
+        "sentence": 0,
+        "overallMastery": 0.18,
+        "mastery": 0.18,
+        "correctCount": 1,
+        "wrongCount": 4,
+        "successfulDays": [],
+        "recentErrors": [
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:1",
+            "questionId": "engine:listen-image:0:demo-rabbit",
+            "skill": "listening",
+            "date": "2026-10-08",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.983Z"
+          },
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:2",
+            "questionId": "engine:listen-image:0:demo-rabbit",
+            "skill": "listening",
+            "date": "2026-10-08",
+            "attemptNumber": 2,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.984Z"
+          },
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:1",
+            "questionId": "retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit",
+            "skill": "meaning",
+            "date": "2026-10-08",
+            "attemptNumber": 1,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.986Z"
+          },
+          {
+            "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:2",
+            "questionId": "retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit",
+            "skill": "meaning",
+            "date": "2026-10-08",
+            "attemptNumber": 2,
+            "hintUsed": false,
+            "answeredAt": "2026-10-08T11:12:54.986Z"
+          }
+        ],
+        "stage": "recognizing",
+        "dailySkillEvidence": {
+          "2026-10-08": {
+            "gain": {
+              "meaning": 0.6,
+              "listening": 0,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "loss": {
+              "meaning": 0.55,
+              "listening": 0.55,
+              "spelling": 0,
+              "sentence": 0
+            },
+            "failedSkills": [
+              "listening",
+              "meaning"
+            ]
+          }
+        },
+        "processedEvidenceIds": [
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:1",
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:2",
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:1",
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:2",
+          "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:2:demo-rabbit:1"
+        ],
+        "firstSeenAt": "2026-10-08",
+        "firstLearnedAt": "2026-10-08",
+        "nextReviewAt": "2026-10-09",
+        "lastReviewedAt": "2026-10-08",
+        "lastWrongAt": "2026-10-08"
+      }
+    },
+    "userProgress": {
+      "coins": 0,
+      "stars": 0,
+      "completedDays": [],
+      "completedLessonIds": [],
+      "completedUnitIds": [],
+      "activeCourseId": "demo-course",
+      "activeUnitId": "demo-animals"
+    },
+    "petState": {
+      "egg": {
+        "progress": 0,
+        "target": 7,
+        "status": "growing"
+      },
+      "unlockedPetIds": []
+    },
+    "settings": {
+      "showPhonetic": false,
+      "soundEnabled": true,
+      "ttsRate": 0.85,
+      "difficultyProfile": "beginner-primary"
+    },
+    "activeSession": {
+      "id": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c",
+      "date": "2026-10-08",
+      "courseId": "demo-course",
+      "unitId": "demo-animals",
+      "type": "lesson",
+      "status": "active",
+      "startedAt": "2026-10-08T11:12:54.981Z",
+      "lessonId": "demo-animals:lesson:1",
+      "firstTimeLessonCompletion": true,
+      "newWordIds": [
+        "demo-cat",
+        "demo-dog",
+        "demo-bird",
+        "demo-fish",
+        "demo-rabbit"
+      ],
+      "reviewWordIds": [],
+      "stage": "imageWord",
+      "questionPlan": [
+        {
+          "id": "engine:listen-image:0:demo-rabbit",
+          "wordId": "demo-rabbit",
+          "attempts": 2,
+          "type": "listen-image",
+          "prompt": "听一听，选出正确图片",
+          "correctAnswer": "demo-rabbit",
+          "optionIds": [
+            "demo-bird",
+            "demo-rabbit",
+            "demo-fish",
+            "demo-dog"
+          ],
+          "variant": "visual",
+          "audioText": "rabbit",
+          "slowAudioEnabled": true
+        },
+        {
+          "id": "engine:image-word:1:demo-cat",
+          "wordId": "demo-cat",
+          "attempts": 1,
+          "type": "image-word",
+          "prompt": "看图片，选择正确的单词",
+          "correctAnswer": "demo-cat",
+          "optionIds": [
+            "demo-bird",
+            "demo-dog",
+            "demo-fish",
+            "demo-cat"
+          ],
+          "variant": "visual",
+          "slowAudioEnabled": false
+        },
+        {
+          "id": "engine:listen-word:2:demo-dog",
+          "wordId": "demo-dog",
+          "attempts": 1,
+          "type": "listen-word",
+          "prompt": "听一听，选出听到的单词",
+          "correctAnswer": "demo-dog",
+          "optionIds": [
+            "demo-dog",
+            "demo-bird",
+            "demo-rabbit",
+            "demo-fish"
+          ],
+          "variant": "choice",
+          "audioText": "dog",
+          "slowAudioEnabled": true
+        },
+        {
+          "id": "retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit",
+          "wordId": "demo-rabbit",
+          "attempts": 2,
+          "type": "image-word",
+          "prompt": "看图片，选择正确的单词",
+          "correctAnswer": "demo-rabbit",
+          "optionIds": [
+            "demo-fish",
+            "demo-rabbit",
+            "demo-dog",
+            "demo-cat"
+          ],
+          "variant": "visual",
+          "slowAudioEnabled": false
+        },
+        {
+          "id": "engine:image-word:3:demo-bird",
+          "wordId": "demo-bird",
+          "attempts": 1,
+          "type": "image-word",
+          "prompt": "看图片，选择正确的单词",
+          "correctAnswer": "demo-bird",
+          "optionIds": [
+            "demo-bird",
+            "demo-fish",
+            "demo-cat",
+            "demo-dog"
+          ],
+          "variant": "visual",
+          "slowAudioEnabled": false
+        },
+        {
+          "id": "engine:listen-image:4:demo-fish",
+          "wordId": "demo-fish",
+          "attempts": 1,
+          "type": "listen-image",
+          "prompt": "听一听，选出正确图片",
+          "correctAnswer": "demo-fish",
+          "optionIds": [
+            "demo-bird",
+            "demo-dog",
+            "demo-rabbit",
+            "demo-fish"
+          ],
+          "variant": "visual",
+          "audioText": "fish",
+          "slowAudioEnabled": true
+        },
+        {
+          "id": "retry:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:2:demo-rabbit",
+          "wordId": "demo-rabbit",
+          "attempts": 1,
+          "type": "chinese-word",
+          "prompt": "“兔子” 的英文是什么？",
+          "correctAnswer": "demo-rabbit",
+          "optionIds": [
+            "demo-fish",
+            "demo-dog",
+            "demo-cat",
+            "demo-rabbit"
+          ],
+          "variant": "choice",
+          "slowAudioEnabled": false
+        },
+        {
+          "id": "engine:missing-letter:5:demo-cat",
+          "wordId": "demo-cat",
+          "attempts": 0,
+          "type": "spell",
+          "variant": "blank",
+          "prompt": "补上缺少的字母：c_t",
+          "correctAnswer": "a",
+          "optionIds": [
+            "n",
+            "o",
+            "a"
+          ]
+        },
+        {
+          "id": "engine:sentence-fill:6:demo-dog",
+          "wordId": "demo-dog",
+          "attempts": 0,
+          "type": "sentence",
+          "variant": "blank",
+          "prompt": "填一填：This is a ____.",
+          "correctAnswer": "dog",
+          "optionIds": [
+            "cat",
+            "dog",
+            "bird"
+          ]
+        },
+        {
+          "id": "engine:sentence-order:7:demo-bird",
+          "wordId": "demo-bird",
+          "attempts": 0,
+          "type": "sentence",
+          "variant": "order",
+          "prompt": "按顺序点词块，拼出句子",
+          "correctAnswer": "[\"This\",\"is\",\"a\",\"bird.\"]",
+          "optionIds": [
+            "This",
+            "bird.",
+            "is",
+            "a"
+          ],
+          "audioText": "This is a bird.",
+          "slowAudioEnabled": true,
+          "chineseClue": "这是一只鸟。"
+        }
+      ],
+      "currentQuestionIndex": 6,
+      "currentQuestionId": "retry:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:2:demo-rabbit",
+      "answers": [
+        {
+          "questionId": "engine:listen-image:0:demo-rabbit",
+          "wordId": "demo-rabbit",
+          "questionType": "listen-image",
+          "skill": "listening",
+          "correct": false,
+          "answer": "demo-bird",
+          "attemptNumber": 1,
+          "hintUsed": false,
+          "answeredAt": "2026-10-08T11:12:54.983Z",
+          "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:1",
+          "evidenceSource": "recorded"
+        },
+        {
+          "questionId": "engine:listen-image:0:demo-rabbit",
+          "wordId": "demo-rabbit",
+          "questionType": "listen-image",
+          "skill": "listening",
+          "correct": false,
+          "answer": "demo-bird",
+          "attemptNumber": 2,
+          "hintUsed": false,
+          "answeredAt": "2026-10-08T11:12:54.984Z",
+          "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:0:demo-rabbit:2",
+          "evidenceSource": "recorded"
+        },
+        {
+          "questionId": "engine:image-word:1:demo-cat",
+          "wordId": "demo-cat",
+          "questionType": "image-word",
+          "skill": "meaning",
+          "correct": true,
+          "answer": "demo-cat",
+          "attemptNumber": 1,
+          "hintUsed": false,
+          "answeredAt": "2026-10-08T11:12:54.985Z",
+          "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:image-word:1:demo-cat:1",
+          "evidenceSource": "recorded"
+        },
+        {
+          "questionId": "engine:listen-word:2:demo-dog",
+          "wordId": "demo-dog",
+          "questionType": "listen-word",
+          "skill": "listening",
+          "correct": true,
+          "answer": "demo-dog",
+          "attemptNumber": 1,
+          "hintUsed": false,
+          "answeredAt": "2026-10-08T11:12:54.985Z",
+          "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-word:2:demo-dog:1",
+          "evidenceSource": "recorded"
+        },
+        {
+          "questionId": "retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit",
+          "wordId": "demo-rabbit",
+          "questionType": "image-word",
+          "skill": "meaning",
+          "correct": false,
+          "answer": "demo-fish",
+          "attemptNumber": 1,
+          "hintUsed": false,
+          "answeredAt": "2026-10-08T11:12:54.986Z",
+          "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:1",
+          "evidenceSource": "recorded"
+        },
+        {
+          "questionId": "retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit",
+          "wordId": "demo-rabbit",
+          "questionType": "image-word",
+          "skill": "meaning",
+          "correct": false,
+          "answer": "demo-fish",
+          "attemptNumber": 2,
+          "hintUsed": false,
+          "answeredAt": "2026-10-08T11:12:54.986Z",
+          "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:2",
+          "evidenceSource": "recorded"
+        },
+        {
+          "questionId": "engine:image-word:3:demo-bird",
+          "wordId": "demo-bird",
+          "questionType": "image-word",
+          "skill": "meaning",
+          "correct": true,
+          "answer": "demo-bird",
+          "attemptNumber": 1,
+          "hintUsed": false,
+          "answeredAt": "2026-10-08T11:12:54.987Z",
+          "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:image-word:3:demo-bird:1",
+          "evidenceSource": "recorded"
+        },
+        {
+          "questionId": "engine:listen-image:4:demo-fish",
+          "wordId": "demo-fish",
+          "questionType": "listen-image",
+          "skill": "listening",
+          "correct": true,
+          "answer": "demo-fish",
+          "attemptNumber": 1,
+          "hintUsed": false,
+          "answeredAt": "2026-10-08T11:12:54.987Z",
+          "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:engine:listen-image:4:demo-fish:1",
+          "evidenceSource": "recorded"
+        },
+        {
+          "questionId": "retry:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:2:demo-rabbit",
+          "wordId": "demo-rabbit",
+          "questionType": "chinese-word",
+          "skill": "meaning",
+          "correct": true,
+          "answer": "demo-rabbit",
+          "attemptNumber": 1,
+          "hintUsed": false,
+          "answeredAt": "2026-10-08T11:12:54.987Z",
+          "evidenceId": "4c330bd5-5a13-40a8-b223-ffb5f13a3b7c:retry:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:2:demo-rabbit:1",
+          "evidenceSource": "recorded"
+        }
+      ],
+      "correctCount": 5,
+      "wrongCount": 2,
+      "rewardClaimed": false,
+      "learnIndex": 5,
+      "autoPlayedWordIds": [],
+      "autoPlayedQuestionIds": [],
+      "autoPlayedFeedbackIds": [],
+      "retryQueue": [
+        {
+          "wordId": "demo-rabbit",
+          "sourceQuestionId": "engine:listen-image:0:demo-rabbit",
+          "questionId": "retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit",
+          "scheduledIndex": 3,
+          "completed": true,
+          "generation": 1,
+          "outcome": "wrong"
+        },
+        {
+          "wordId": "demo-rabbit",
+          "sourceQuestionId": "retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit",
+          "questionId": "retry:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:2:demo-rabbit",
+          "scheduledIndex": 6,
+          "completed": true,
+          "generation": 2,
+          "outcome": "correct"
+        }
+      ],
+      "retryAddedQuestionIds": [
+        "retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit",
+        "retry:retry:engine:listen-image:0:demo-rabbit:1:demo-rabbit:2:demo-rabbit"
+      ],
+      "retryDeferrals": [],
+      "createdAt": "2026-10-08T11:12:54.981Z",
+      "updatedAt": "2026-10-08T11:12:54.988Z",
+      "questionFeedback": "correct",
+      "selectedAnswer": "demo-rabbit"
+    }
+  }
+}
